@@ -1,77 +1,77 @@
 ## Portfolio
 ---
-### Insurance
+### Insurance AI & Automation
 
 [Enterprise Data & AI Transformation — Snellings Walters Insurance Agency](/01_insurance_snellings)
 <img src="images/01_insurance_snellings.jpg?raw=true"/>
 
-Leading enterprise-wide data and AI transformation as Director of Data Analytics & AI Automation. Driving strategy, execution, and team building across analytics and AI initiatives.
+Leading enterprise-wide data and AI transformation as Director of Data Analytics & AI Automation. Driving strategy, execution, and team building across analytics, BigQuery data lake, and agentic AI initiatives for a 70+ year old Atlanta insurance agency.
 
 ---
 
-[MDM & Cloud Data Warehouse Migration — Tune Protect Insurance, APAC](/02_insurance_tuneprotect)
+[DocuScan AI — Enterprise Document Intelligence](https://huggingface.co/spaces/pramodmisra/docuscan-ai)
 <img src="images/02_insurance_tuneprotect.jpg?raw=true"/>
 
-End-to-end MDM implementation for a $260M market-cap insurer. Migrated on-premise to cloud, built data dictionary, and mapped data across underwriting, sales, and marketing. Delivered 50%+ CRM campaign efficacy and Power BI dashboards for daily/weekly/monthly reviews.
+Full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. Features AI-powered extraction with 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, and BigQuery integration with 323K+ policies. Built with FastAPI, React, LlamaParse, and LlamaIndex. **Live at [docuscan.5gvector.com](https://docuscan.5gvector.com)**
 
 ---
-### Pharma
+### AI & Machine Learning
 
-[AWS Redshift Migration & Cost Optimization — North America Pharma Company](/03_pharma_redshift)
-<img src="images/03_pharma_redshift.jpg?raw=true"/>
-
-Migrated data feeds, reports, and dashboards from on-premise warehouse to AWS Redshift. Developed SQL queries for feed generation and QC. Delivered ~$1.5M in operational savings through cross-functional coordination.
-
----
-
-[Post-Merger Data Standardization — Fortune 500 Pharma, Boston](/04_pharma_merger)
-<img src="images/04_pharma_merger.jpg?raw=true"/>
-
-Resolved data conflicts arising from a biotech merger using an incremental agile approach. Built a data catalogue and dictionary in collaboration with business, tech, and vendor teams to deliver a standardized database migration.
-
----
-
-[Report Migration & Cross-Timezone Documentation — Global Pharma Company](/05_pharma_migration)
+[Nova Insurance Claims AI — Amazon Nova Hackathon](https://huggingface.co/spaces/pramodmisra/nova-insurance-claims-ai)
 <img src="images/05_pharma_migration.jpg?raw=true"/>
 
-Led report migration and data process mapping across 3 time zones for one of the largest global pharma companies. Created data flow diagrams, variable definitions, and end-user "how-to" guides to ensure smooth migration.
+Insurance claims processing application powered by Amazon Nova foundation models. Automates claims intake, document analysis, and decision support for insurance adjusters. Built for the Amazon Nova AI Hackathon on DevPost.
 
 ---
-### Telecom
 
-[Database Merger & AWS Cloud Migration](/06_telecom_merger)
+[ClaimSense AI — Insurance Claims Intelligence](https://huggingface.co/spaces/pramodmisra/claimsense-ai-demo)
 <img src="images/06_telecom_merger.jpg?raw=true"/>
 
-Spearheaded the merger of two large databases ($1.8B & $1.2B market-cap companies) into a single AWS cloud database. Delivered complete documentation, data mapping, and migration — one month ahead of the set timeline.
+AI-powered claims analysis demo with a companion [training environment](https://huggingface.co/spaces/pramodmisra/claimsense-ai-trainer) for model fine-tuning. Uses reinforcement learning to optimize claims routing, severity estimation, and fraud detection in insurance workflows.
 
 ---
 
-[Big Data Analytics & Business Intelligence — Vodafone](/07_telecom_vodafone)
+[Claims-Env — RL Environment for Insurance Workflows](https://huggingface.co/spaces/pramodmisra/claims-env)
 <img src="images/07_telecom_vodafone.jpg?raw=true"/>
 
-General Manager at Vodafone with 20+ years of analytics and BI experience. Led analytics strategy and enterprise-level data initiatives across global telecom operations.
+Open reinforcement learning environment for training AI agents on insurance enterprise workflows. Simulates claims processing pipelines where RL agents learn optimal routing, prioritization, and resolution strategies. Tagged: reinforcement-learning, insurance, enterprise-workflows.
 
 ---
 
-[COVID-19 Contact Tracing — Anonymized Mobile Data](/08_telecom_covid)
+[AIReturns — AI-Powered Financial Analysis](https://huggingface.co/spaces/pramodmisra/aireturns)
+<img src="images/10_startup_indicina.jpg?raw=true"/>
+
+AI-driven financial analysis and returns prediction platform. Applies machine learning models to financial data for portfolio analysis, risk assessment, and performance forecasting.
+
+---
+### Kaggle Competitions
+
+[Stanford RNA 3D Folding — Bronze Medal](https://www.kaggle.com/competitions/stanford-rna-3d-folding-part-2)
+<img src="images/03_pharma_redshift.jpg?raw=true"/>
+
+Predicted 3D atomic coordinates of RNA molecules from sequence data. Achieved a top score of 0.422 (MAE) competing against 700+ teams in this Stanford-hosted bioinformatics challenge. Techniques included geometric deep learning, coordinate regression, and ensemble methods.
+
+---
+
+[March Machine Learning Mania 2026 — Bronze Medal](https://www.kaggle.com/competitions/march-machine-learning-mania-2026)
+<img src="images/04_pharma_merger.jpg?raw=true"/>
+
+Predicted NCAA March Madness tournament outcomes using historical game data, team statistics, and advanced metrics. Applied gradient boosting, Elo ratings, and probabilistic modeling to forecast win probabilities across all possible matchups.
+
+---
+### Healthcare & Data Science
+
+[RadTriage AI — Radiology Triage System](https://huggingface.co/spaces/pramodmisra/radtriage-AI)
 <img src="images/08_telecom_covid.jpg?raw=true"/>
 
-Developed a contact tracing solution using anonymized mobile data during the COVID-19 pandemic. Methodology published via AI Hub.
+AI-powered radiology triage system that assists in prioritizing medical imaging cases by urgency. Uses deep learning for image classification to flag critical findings, reducing time-to-diagnosis for emergency cases. Built with Gradio.
 
 ---
-### Startups & Entrepreneurship
 
 [Unifi.ai — Data Privacy Platform for Healthcare](/09_startup_unifi)
 <img src="images/09_startup_unifi.jpg?raw=true"/>
 
 Co-founded and served as Chief AI Officer at a health-tech startup building an automated data privacy compliance platform. Featured in Forbes, Entrepreneur, Inc., and other major publications. Georgia Tech CreateX 2022 cohort.
-
----
-
-[Indicina — AI-Driven Credit Scoring, Nigeria](/10_startup_indicina)
-<img src="images/10_startup_indicina.jpg?raw=true"/>
-
-Analytics engineering consultant for a Nigerian credit-scoring startup. Built an AI-driven scoring model using bank and merchant transaction data, incorporating NLP for transaction segmentation and predictive scenario modeling.
 
 ---
 ### Media Coverage
