@@ -10,7 +10,7 @@ Leading enterprise-wide data and AI transformation as Director of Data Analytics
 ---
 
 [DocuScan AI — Enterprise Document Intelligence](https://huggingface.co/spaces/pramodmisra/docuscan-ai)
-<img src="images/02_insurance_tuneprotect.jpg?raw=true"/>
+<img src="images/docuscan_ai.png?raw=true"/>
 
 Full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. Features AI-powered extraction with 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, and BigQuery integration with 323K+ policies. Built with FastAPI, React, LlamaParse, and LlamaIndex. **Live at [docuscan.5gvector.com](https://docuscan.5gvector.com)**
 
@@ -18,51 +18,51 @@ Full-stack document intelligence platform replacing the paper-to-system pipeline
 ### AI & Machine Learning
 
 [Nova Insurance Claims AI — Amazon Nova Hackathon](https://huggingface.co/spaces/pramodmisra/nova-insurance-claims-ai)
-<img src="images/05_pharma_migration.jpg?raw=true"/>
+<img src="images/nova_insurance_claims_ai.png?raw=true"/>
 
 Insurance claims processing application powered by Amazon Nova foundation models. Automates claims intake, document analysis, and decision support for insurance adjusters. Built for the Amazon Nova AI Hackathon on DevPost.
 
 ---
 
 [ClaimSense AI — Insurance Claims Intelligence](https://huggingface.co/spaces/pramodmisra/claimsense-ai-demo)
-<img src="images/06_telecom_merger.jpg?raw=true"/>
+<img src="images/claimsense_ai.png?raw=true"/>
 
 AI-powered claims analysis demo with a companion [training environment](https://huggingface.co/spaces/pramodmisra/claimsense-ai-trainer) for model fine-tuning. Uses reinforcement learning to optimize claims routing, severity estimation, and fraud detection in insurance workflows.
 
 ---
 
 [Claims-Env — RL Environment for Insurance Workflows](https://huggingface.co/spaces/pramodmisra/claims-env)
-<img src="images/07_telecom_vodafone.jpg?raw=true"/>
+<img src="images/claims_env.png?raw=true"/>
 
 Open reinforcement learning environment for training AI agents on insurance enterprise workflows. Simulates claims processing pipelines where RL agents learn optimal routing, prioritization, and resolution strategies. Tagged: reinforcement-learning, insurance, enterprise-workflows.
 
 ---
 
-[AIReturns — AI-Powered Financial Analysis](https://huggingface.co/spaces/pramodmisra/aireturns)
-<img src="images/10_startup_indicina.jpg?raw=true"/>
+[AIReturns — AI Tool ROI & Breakeven Analysis](https://huggingface.co/spaces/pramodmisra/aireturns)
+<img src="images/aireturns.png?raw=true"/>
 
-AI-driven financial analysis and returns prediction platform. Applies machine learning models to financial data for portfolio analysis, risk assessment, and performance forecasting.
+AI Tool ROI and breakeven analysis platform for insurance agencies. Models manpower savings across InsurTech tools (Comulate, Fulcrum, Tailwind) with interactive cost inputs, FTE equivalents, 18-month projections, and combined vs. per-tool views. Built with FastAPI and React.
 
 ---
 ### Kaggle Competitions
 
-[Stanford RNA 3D Folding — Bronze Medal](https://www.kaggle.com/competitions/stanford-rna-3d-folding-part-2)
-<img src="images/03_pharma_redshift.jpg?raw=true"/>
+[Stanford RNA 3D Folding — Bronze Medal](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2)
+<img src="images/kaggle_stanford_rna.png?raw=true"/>
 
-Predicted 3D atomic coordinates of RNA molecules from sequence data. Achieved a top score of 0.422 (MAE) competing against 700+ teams in this Stanford-hosted bioinformatics challenge. Techniques included geometric deep learning, coordinate regression, and ensemble methods.
+Predicted 3D atomic coordinates of RNA molecules from sequence data in this $75K Stanford University competition. Competed against 1,867 teams with techniques including geometric deep learning, coordinate regression, and ensemble methods.
 
 ---
 
 [March Machine Learning Mania 2026 — Bronze Medal](https://www.kaggle.com/competitions/march-machine-learning-mania-2026)
-<img src="images/04_pharma_merger.jpg?raw=true"/>
+<img src="images/kaggle_march_mania.png?raw=true"/>
 
-Predicted NCAA March Madness tournament outcomes using historical game data, team statistics, and advanced metrics. Applied gradient boosting, Elo ratings, and probabilistic modeling to forecast win probabilities across all possible matchups.
+Forecasted 2026 NCAA men's and women's basketball tournament outcomes in this $50K Kaggle competition. Competed against 3,462 teams using gradient boosting, Elo ratings, and probabilistic modeling to predict win probabilities across all possible matchups.
 
 ---
 ### Healthcare & Data Science
 
 [RadTriage AI — Radiology Triage System](https://huggingface.co/spaces/pramodmisra/radtriage-AI)
-<img src="images/08_telecom_covid.jpg?raw=true"/>
+<img src="images/radtriage_ai.png?raw=true"/>
 
 AI-powered radiology triage system that assists in prioritizing medical imaging cases by urgency. Uses deep learning for image classification to flag critical findings, reducing time-to-diagnosis for emergency cases. Built with Gradio.
 
