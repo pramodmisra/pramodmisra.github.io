@@ -1,5 +1,45 @@
-## Portfolio
+## Five Areas of Focus
+
+Where I'm building public expertise as a CDO/CAIO operator at the intersection of insurance domain depth and production AI. Each area links to the role-question it answers, the work I've shipped, the market signal I track, and what's coming next.
+
 ---
+
+### [01 — Document Intelligence at Scale](/focus-document-intelligence)
+
+Convert insurance's unstructured document estate into governed, decision-ready data. COIs, dec pages, endorsements, loss runs, SOVs, medical records — with ACORD-aligned schemas, full lineage, and E&O-grade accuracy thresholds.
+
+---
+
+### [02 — Reference Architecture for Regulated AI](/focus-reference-architecture)
+
+Establish the deterministic-AI architecture for regulated decisions. Separate probabilistic understanding from deterministic action — six layers (intake, understanding, decision, action, truth, guardrail) that survive an E&O audit.
+
+---
+
+### [03 — Insurance Data Fabric](/focus-data-fabric)
+
+Build a unified semantic layer across AMS, policy admin, claims, and billing. Modern lakehouse with deterministic entity resolution — the precondition for analytics, AI, regulatory reporting, and M&A integration.
+
+---
+
+### [04 — AI Governance & Model Risk Management](/focus-governance)
+
+Stand up MRM aligned to NAIC, Colorado SB21-169, NY DFS, and the EU AI Act. Compliance as a paved road, not a gate.
+
+---
+
+### [05 — P&L Attribution and Market Signal](/focus-pnl-attribution)
+
+Convert AI investment into measurable combined-ratio and producer-productivity gains. Every initiative tied to a named lever the CFO trusts.
+
+---
+
+## Portfolio — Proof Points
+
+Below: the projects, demos, papers, and recognition behind the five focus areas. Each focus page above cites these as evidence.
+
+---
+
 ### Insurance AI & Automation
 
 [Enterprise Data & AI Transformation — Snellings Walters Insurance Agency](/01_insurance_snellings)
