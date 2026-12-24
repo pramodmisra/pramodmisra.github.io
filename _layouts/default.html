@@ -16,6 +16,14 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    {% seo %}
    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+   <style>
+      .site-nav{margin:0 0 20px}
+      .site-nav a{display:inline-block;padding:4px 0;margin-right:10px;font-size:13px}
+      .site-nav a:last-child{margin-right:0}
+      @media screen and (min-width:961px) and (max-height:800px){header,footer{position:static}footer{clear:left}}
+      .site-nav a:hover,.site-nav a:focus{font-weight:inherit;text-decoration:underline}
+      .site-nav a[aria-current]{color:#222;border-bottom:2px solid #267CB9}
+   </style>
    <!--[if lt IE 9]>
    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
    <![endif]-->
@@ -24,6 +32,11 @@
    <div class="wrapper">
       <header>
          <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
+         <nav class="site-nav" aria-label="Main">
+            <a href="{{ "/" | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+            <a href="{{ "/#five-areas-of-focus" | relative_url }}"{% if page.url contains "/focus-" %} aria-current="true"{% endif %}>Focus Areas</a>
+            <a href="{{ "/quantum-readiness" | relative_url }}"{% if page.url contains "/quantum-readiness" %} aria-current="page"{% endif %}>Quantum Readiness</a>
+         </nav>
          {% if site.logo %}
          <img src="{{site.logo | relative_url}}" alt="Logo" />
          {% endif %}
