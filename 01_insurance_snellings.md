@@ -57,6 +57,6 @@ def train_risk_model(df, target_col="claim_flag"):
 
 **4. Establish data governance and reporting standards**
 
-Built data dictionaries, enforced schema validation across upstream feeds, and delivered executive-level dashboards in Power BI — enabling data-driven decision making at every level of the organization.
+Built data dictionaries, enforced schema validation across upstream feeds, and delivered executive-level dashboards — enabling data-driven decision making at every level of the organization.
 
 For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)

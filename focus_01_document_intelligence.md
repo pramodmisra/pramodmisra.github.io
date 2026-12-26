@@ -15,31 +15,23 @@ More than **80% of the information that drives underwriting, claims, and servici
 
 ### What I've shipped
 
-- **[unifi.ai COI Compliance Scanner](https://unifi.ai)** — production AI compliance scanner. Upload a Certificate of Insurance, LlamaParse + Claude Vision extract structured fields, deterministic Python rules engine returns a coverage verdict. Live with Free / $49 / $199 plans.
-- **[DocuScan AI — Enterprise Document Intelligence](https://huggingface.co/spaces/pramodmisra/docuscan-ai)** — full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, BigQuery integration with 323K+ policies. Live at [docuscan.5gvector.com](https://docuscan.5gvector.com).
+- **COI Compliance Scanner** — LlamaParse + Claude Vision extract structured fields from a Certificate of Insurance, then a deterministic Python rules engine returns a coverage verdict.
+- **[unifi.ai](https://unifi.ai)** — rate intelligence for P&C pricing, built on public rate filings. Its filing reader extracts the elements of the actuarial justification with the page each came from.
+- **[DocuScan AI — Enterprise Document Intelligence](https://docuscan.5gvector.com)** — full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, data-warehouse integration.
 - **5gVector Endorsement Analyzer** — 17 ISO forms, 16 rules, E&O scorer, pdfplumber + Claude extraction. 4 API routers, 5 frontend pages, 81 tests.
-- **Six-layer architecture** — Intake / Understanding / Decision / Action / Truth / Guardrail. Used in production at SWIA and reusable across document types. See [Focus 02](/focus-reference-architecture) for the architecture detail.
-- **[Enterprise Data & AI Transformation at SWIA](/01_insurance_snellings)** — full case study including the BigQuery integration of 323K+ policies behind DocuScan.
+- **Six-layer architecture** — Intake / Understanding / Decision / Action / Truth / Guardrail. Used in production and reusable across document types. See [Focus 02](/focus-reference-architecture) for the architecture detail.
+- **[Enterprise Data & AI Transformation](/01_insurance_snellings)** — full case study.
 - **ACORD Student Challenge** — runner-up. Recognition from the standards body whose forms power the entire industry.
 
-### What's coming next
+### Working on
 
-| Quarter | Deliverable |
-|---------|-------------|
-| Q2 2026 | COI scanner public beta + accuracy scorecard v1 |
-| Q3 2026 | Loss runs as a new document type · Open benchmark suite on GitHub |
-| Q3 2026 | MCP server for COI parsing — submitted to Anthropic directory |
-| Q4 2026 | SOVs as a new document type · Medical-record extraction pilot |
+- Loss runs and SOVs as new document types, with a medical-record extraction pilot to follow
+- A published accuracy scorecard and an open benchmark for insurance document extraction
+- An MCP server for COI parsing
 
 ### Market signal I track
 
 Hyperscience · Indico Data · Roots Automation · Send · Convr · Cytora · Federato · Ushur · Sixfold · ACORD Forms Working Group · IVANS releases · NAIC SERFF · Applied Epic, Vertafore AMS360/Sagitta, EZLynx, HawkSoft document capabilities · Verisk and CCC Intelligent Solutions earnings on document AI.
-
-### Success metrics
-
-- Benchmark accuracy ≥ 97% on critical coverage fields by Q4 2026
-- 1,000+ scanner uses by Q3 2026
-- Cited as reference architecture in at least one carrier RFP or insurtech blog by Q4 2026
 
 ---
 

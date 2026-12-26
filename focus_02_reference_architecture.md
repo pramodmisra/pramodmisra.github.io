@@ -17,32 +17,23 @@ This is the sharpest differentiator versus generalist CAIO candidates: most ship
 
 ### What I've shipped
 
-- **Six-layer architecture** — documented and used in production at SWIA across multiple workflows. Pattern lives behind unifi.ai, the 5gVector endorsement analyzer, and the carrier-accounting MCP.
+- **Six-layer architecture** — documented and used in production across multiple insurance workflows. Pattern lives behind the COI compliance scanner, the 5gVector endorsement analyzer, and the carrier-accounting MCP.
 - **GIA — Georgia Insurance AI** — three-LOB FastAPI agent serving as a working reference implementation.
 - **5gVector EpicConnect MCP** — 18-tool MCP server bridging Applied Epic AMS and BigQuery. Under Anthropic directory review.
-- **[ClaimSense AI](https://huggingface.co/spaces/pramodmisra/claimsense-ai-demo)** + **[Claims-Env](https://huggingface.co/spaces/pramodmisra/claims-env)** — RL environment for insurance claims workflows. Working example of the *Decision* layer with explicit reward signals.
+- **[ClaimSense AI](https://github.com/pramodmisra/claimsense-ai)** + **[Claims-Env](https://huggingface.co/spaces/pramodmisra/claims-env)** — RL environment for insurance claims workflows. Working example of the *Decision* layer with explicit reward signals.
 - **[Nova Insurance Claims AI](https://huggingface.co/spaces/pramodmisra/nova-insurance-claims-ai)** — Amazon Nova Hackathon entry showing the same six-layer pattern under a different foundation model.
 - **Power of 15** — assertion-based coding standard whose safety primitives crosswalk cleanly to MRM controls. See [Focus 04](/focus-governance) for the governance crosswalk.
 
-### What's coming next
+### Working on
 
-| Quarter | Deliverable |
-|---------|-------------|
-| Q2 2026 | Open-source reference implementation skeleton (Python + TS) |
-| Q3 2026 | **Cornerstone whitepaper:** *A Reference Architecture for Regulated AI in P&C Insurance* |
-| Q3 2026 | 2 MCP servers accepted to Anthropic directory |
-| Q4 2026 | ACORD Connect 2026 talk · Public GIA sandbox |
-| 2027 | Power of 15 → Insurance AI Coding Standard extension paper |
+- An open-source reference implementation in Python and TypeScript
+- A whitepaper: *A Reference Architecture for Regulated AI in P&C Insurance*
+- A public GIA sandbox
+- Extending Power of 15 into an insurance AI coding standard
 
 ### Market signal I track
 
 Anthropic, OpenAI, Google insurance case studies and partnerships · Federato, Akur8, Coalition, Sixfold, Indico, Tractable, Lemonade engineering blogs · NAIC AI Model Bulletin adoption · NIST AI RMF Insurance Profile · ICAIF, NeurIPS Workshop on AI in Finance · LangChain / LlamaIndex insurance integrations.
-
-### Success metrics
-
-- Reference repo: 200+ GitHub stars by Q4 2026
-- 2 MCP servers accepted to Anthropic directory by Q3 2026
-- 1 conference talk delivered, 1 podcast appearance by Q4 2026
 
 ---
 

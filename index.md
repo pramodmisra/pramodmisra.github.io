@@ -1,6 +1,6 @@
 ## Five Areas of Focus
 
-Where I'm building public expertise as a CDO/CAIO operator at the intersection of insurance domain depth and production AI. Each area links to the role-question it answers, the work I've shipped, the market signal I track, and what's coming next.
+Where I'm building public expertise as a CDO/CAIO operator at the intersection of insurance domain depth and production AI. Each area links to the role-question it answers, the work I've shipped, the market signal I track, and what I'm working on.
 
 ---
 
@@ -45,14 +45,14 @@ Below: the projects, demos, papers, and recognition behind the five focus areas.
 [Enterprise Data & AI Transformation — Snellings Walters Insurance Agency](/01_insurance_snellings)
 <img src="images/01_insurance_snellings.jpg?raw=true"/>
 
-Leading enterprise-wide data and AI transformation as Director of Data Analytics & AI Automation. Driving strategy, execution, and team building across analytics, BigQuery data lake, and agentic AI initiatives for a 70+ year old Atlanta insurance agency.
+Leading enterprise-wide data and AI transformation as Director of Data Analytics & AI Automation. Driving strategy, execution, and team building across analytics, data platform, and agentic AI initiatives for a 70+ year old Atlanta insurance agency.
 
 ---
 
-[DocuScan AI — Enterprise Document Intelligence](https://huggingface.co/spaces/pramodmisra/docuscan-ai)
+[DocuScan AI — Enterprise Document Intelligence](https://docuscan.5gvector.com)
 <img src="images/docuscan_ai.png?raw=true"/>
 
-Full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. Features AI-powered extraction with 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, and BigQuery integration with 323K+ policies. Built with FastAPI, React, LlamaParse, and LlamaIndex. **Live at [docuscan.5gvector.com](https://docuscan.5gvector.com)**
+Full-stack document intelligence platform replacing the paper-to-system pipeline for insurance agencies. Features AI-powered extraction with 5-factor confidence scoring, 8-stage processing pipeline, multi-org RBAC, and data-warehouse integration. Built with FastAPI, React, LlamaParse, and LlamaIndex. **Live at [docuscan.5gvector.com](https://docuscan.5gvector.com)**
 
 ---
 ### AI & Machine Learning
@@ -64,7 +64,7 @@ Insurance claims processing application powered by Amazon Nova foundation models
 
 ---
 
-[ClaimSense AI — Insurance Claims Intelligence](https://huggingface.co/spaces/pramodmisra/claimsense-ai-demo)
+[ClaimSense AI — Insurance Claims Intelligence](https://github.com/pramodmisra/claimsense-ai)
 <img src="images/claimsense_ai.png?raw=true"/>
 
 AI-powered claims analysis demo with a companion [training environment](https://huggingface.co/spaces/pramodmisra/claimsense-ai-trainer) for model fine-tuning. Uses reinforcement learning to optimize claims routing, severity estimation, and fraud detection in insurance workflows.
@@ -78,7 +78,7 @@ Open reinforcement learning environment for training AI agents on insurance ente
 
 ---
 
-[AIReturns — AI Tool ROI & Breakeven Analysis](https://huggingface.co/spaces/pramodmisra/aireturns)
+AIReturns — AI Tool ROI & Breakeven Analysis
 <img src="images/aireturns.png?raw=true"/>
 
 AI Tool ROI and breakeven analysis platform for insurance agencies. Models manpower savings across InsurTech tools (Comulate, Fulcrum, Tailwind) with interactive cost inputs, FTE equivalents, 18-month projections, and combined vs. per-tool views. Built with FastAPI and React.
@@ -101,7 +101,7 @@ Forecasted 2026 NCAA men's and women's basketball tournament outcomes in this $5
 ---
 ### Healthcare & Data Science
 
-[RadTriage AI — Radiology Triage System](https://huggingface.co/spaces/pramodmisra/radtriage-AI)
+[RadTriage AI — Radiology Triage System](https://github.com/pramodmisra/radtriage-ai)
 <img src="images/radtriage_ai.png?raw=true"/>
 
 AI-powered radiology triage system that assists in prioritizing medical imaging cases by urgency. Uses deep learning for image classification to flag critical findings, reducing time-to-diagnosis for emergency cases. Built with Gradio.
@@ -122,7 +122,7 @@ Co-founded and served as Chief AI Officer at a health-tech startup building an a
 - [Forbes — Innovation & Data Privacy (Dec 2022)](https://www.forbes.com/sites/adigaskell/2022/12/13/how-can-innovation-be-better-disseminated/)
 - [CEOWorld — Privacy Stack for Healthcare (Dec 2022)](https://ceoworld.biz/2022/12/17/building-privacy-stack-for-healthcare-in-unifi-ai/)
 - [NY Weekly — Unifi.ai Data Privacy Solutions (Dec 2022)](https://nyweekly.com/tech/unifi-ai-brings-flexible-automated-solutions-to-data-privacy-compliance/)
-- [Microsoft Community — Machine Learning (Dec 2022)](https://community.blob.core.windows.net/blog/microsoft-going-down-the-path-of-machine-learning/)
+- Microsoft Community — Machine Learning (Dec 2022)
 - [Daily Scanner — Data Privacy with Unifi.ai (Jul 2023)](https://www.dailyscanner.com/how-founder-pramod-misra-is-driving-a-new-standard-of-data-privacy-with-unifi-ai/)
 - [Indian Express — Teaching AI to All (Jul 2018)](https://indianexpress.com/article/cities/mumbai/from-all-walks-of-life-they-meet-to-talk-on-artificial-intelligence-impact-on-tech-jobs-5240645/)
 - [Mobile World Live — Big Data in Telcos (May 2019)](https://www.mobileworldlive.com/featured-content/top-three/vodafone-idea-exec-highlights-big-data-pitfalls)
@@ -140,13 +140,13 @@ Co-founded and served as Chief AI Officer at a health-tech startup building an a
 ### Speaking Engagements & Recognition
 
 - [USPTO — AI Inventorship Listening Session (Apr 2023)](https://www.uspto.gov/about-us/events/ai-inventorship-listening-session-east-coast)
-- [Georgia Tech — AI for Lifelong Learning Symposium (Apr 2024)](https://c21u.gatech.edu/ai-lifetime-learning-symposium)
+- [Georgia Tech — AI for Lifetime Learning Symposium (Apr 2024)](https://c21u.gatech.edu/event/2024/04/04/ai-lifetime-learning-symposium)
 - [Georgia Tech — Knowledge Graphs Speaker](https://southbigdatahub.org/newsblog/past-data-science-education-workforce-working-group-speakers)
 - [TMForum — Big Data in Telcos, France (May 2019)](https://www.mobileworldlive.com/featured-content/top-three/vodafone-idea-exec-highlights-big-data-pitfalls)
 - [Telecoms World Asia — Digital Transformation (Oct 2020)](https://app.qwoted.com/opportunities/event-digital-transformation-in-emerging-markets-2020)
 - [AI Forum — Advisory Board Member](https://ai-forum.com/advisory-board/)
-- [IAPP — Young Privacy Professional Recognition](https://iapp.org/about/members/young-privacy-pro/)
-- [Georgia Tech CreateX 2022 — Demo Day](https://demoday.create-x.app/founders)
+- [IAPP — Young Privacy Professional Recognition (archived page, Feb 2023)](https://web.archive.org/web/20230201231929/https://iapp.org/about/members/young-privacy-pro/)
+- [Georgia Tech CreateX 2022 — Demo Day](https://create-x.gatech.edu/2022-demo-day)
 
 ---
 ### Videos
