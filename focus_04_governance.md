@@ -39,4 +39,4 @@ NAIC AI(H) Working Group bulletins · NIST AI RMF + crosswalks · FTC AI guidanc
 
 ---
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

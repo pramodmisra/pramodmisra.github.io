@@ -34,4 +34,4 @@ Guidewire, Duck Creek, Applied Epic, Vertafore, Majesco, EIS, Socotra roadmaps Â
 
 ---
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) Â· [GitHub](https://github.com/pramodmisra)

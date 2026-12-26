@@ -35,4 +35,4 @@ Hyperscience · Indico Data · Roots Automation · Send · Convr · Cytora · Fe
 
 ---
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

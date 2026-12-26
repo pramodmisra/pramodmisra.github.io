@@ -69,4 +69,4 @@ Combined the segmented transaction features and forward-looking scenario outputs
 
 Extended the model beyond bank statements to incorporate merchant-side transaction records. This dual-source approach provided a richer and more reliable signal, particularly for businesses that operate primarily through point-of-sale or invoice-based revenue.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

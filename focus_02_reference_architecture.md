@@ -37,4 +37,4 @@ Anthropic, OpenAI, Google insurance case studies and partnerships · Federato, A
 
 ---
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

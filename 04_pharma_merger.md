@@ -46,4 +46,4 @@ def track_unit_status(units: list) -> pd.DataFrame:
 
 Identified and filled documentation gaps inherited from the biotech merger. Created clear field-level descriptions, business rules, and owner assignments so the downstream migration team had a single authoritative reference.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

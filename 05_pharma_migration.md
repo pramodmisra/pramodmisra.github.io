@@ -57,4 +57,4 @@ def qc_summary(regions: dict) -> pd.DataFrame:
 
 Authored a set of role-specific "how-to" documents so that day-to-day users could operate confidently on the new system without dependency on the migration team. These guides covered report generation, filter logic, and common troubleshooting steps.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

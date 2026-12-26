@@ -42,4 +42,4 @@ Public carriers — PGR, ALL, TRV, HIG, CB, AIG, CINF, MET, PRU, AFG · Brokerag
 
 ---
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)
