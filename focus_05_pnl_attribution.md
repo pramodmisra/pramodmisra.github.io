@@ -22,28 +22,20 @@ Each lever gets pre/post analysis, holdout segments, instrumented telemetry — 
 
 ### What I've shipped
 
+- **Win-back and lead-intelligence workflows** — daily lead generation with enriched company data such as headcount growth and hiring signals. Hit-ratio lever instrumented end-to-end.
 - **Producer scorecards and at-risk client scoring** — the producer-productivity instrumentation behind the lever.
 - **[TuneProtect Insurance Analytics](/02_insurance_tuneprotect)** — earlier carrier-side analytics work focused on segmentation and lifetime-value attribution.
 - **[Telecom COVID — Bandwidth Pivot Analytics](/08_telecom_covid)** — CFO-level attribution work under crisis conditions; same discipline applied to insurance ratios.
 
-### What's coming next
+### Working on
 
-| Quarter | Deliverable |
-|---------|-------------|
-| Q2 2026 | Public ROI calculator at unifi.ai/roi-calculator (insurance-specific extension of AIReturns) |
-| Q3 2026 | First quarterly P&L Signal Tracker (newsletter + PDF) |
-| Q3 2026 | Earnings-call AI-claim tracker dashboard |
-| Q4 2026 | Lead-generation architecture writeup |
+- A public, insurance-specific version of the AIReturns calculator
+- A quarterly P&L Signal Tracker, including what carriers claim about AI on earnings calls
+- A writeup of a lead-generation architecture
 
 ### Market signal I track
 
 Public carriers — PGR, ALL, TRV, HIG, CB, AIG, CINF, MET, PRU, AFG · Brokerages — MMC, AON, AJG, BRO, WTW, RYAN · Insurtechs — LMND, ROOT, HIPO, CCC, GWRE, VRSK, DOMA · Reinsurance / research — Gallagher Re, Aon Reinsurance, Swiss Re Institute, Dowling, CB Insights · Cohorts — BrokerTech Ventures, Plug and Play Insurtech, Lloyd's Lab, Global Insurance Accelerator.
-
-### Success metrics
-
-- Quarterly P&L Signal Tracker: 250+ subscribers by Q4 2026
-- Public ROI calculator: 500+ uses by Q1 2027
-- Cited by at least one analyst / consultancy report by Q1 2027
 
 ---
 

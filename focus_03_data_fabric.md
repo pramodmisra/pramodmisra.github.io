@@ -15,29 +15,20 @@ Every carrier and large agency has the same problem: **book-of-business truth is
 
 ### What I've shipped
 
+- **Business intelligence suite** — finance, retention, growth and service dashboards generated from YAML configs with star-schema relationships.
 - **5gVector Coverage Intelligence (private beta)** — NFIP flood risk for 694 GA ZIPs + GA DOI bulletins (115 rows) + operator carrier overlays. Isolated subpackage, 133 tests.
 - **[Pharma Redshift Migration](/03_pharma_redshift)**, **[Pharma Merger Data Integration](/04_pharma_merger)**, **[Pharma Data Migration](/05_pharma_migration)** — earlier large-scale entity-resolution and semantic-layer work in pharma, transferable to insurance.
 - **[Telecom Vodafone](/07_telecom_vodafone)**, **[Telecom Merger](/06_telecom_merger)** — book-of-business consolidation across carriers and country units, same pattern that carriers face during M&A.
 
-### What's coming next
+### Working on
 
-| Quarter | Deliverable |
-|---------|-------------|
-| Q2 2026 | Insurance dataset repository v0 — 30+ open datasets indexed |
-| Q3 2026 | Insurance dataset repository v1 on Hugging Face + GitHub |
-| Q3 2026 | Semantic-layer template (dbt + Power BI / Looker) |
-| Q4 2026 | Public entity-resolution reference notebook |
-| Q1 2027 | Speaking slot at one data-platform conference (Snowflake Summit / Databricks Data + AI Summit) |
+- An open index of insurance datasets, on Hugging Face and GitHub
+- A semantic-layer template (dbt + Power BI / Looker)
+- A public entity-resolution reference notebook
 
 ### Market signal I track
 
 Guidewire, Duck Creek, Applied Epic, Vertafore, Majesco, EIS, Socotra roadmaps · Snowflake insurance vertical, Databricks Lakehouse for Insurance, BigQuery insurance solutions · IVANS, AMS360, Sagitta, ACORD Forms 25/27/28 · dbt Labs, Atlan, Collibra, Alation, Monte Carlo case studies · NAIC, FEMA, SERFF, state DOI rate filings.
-
-### Success metrics
-
-- 5,000+ dataset views/downloads by Q4 2026
-- 1 reference customer or insurtech using a public template by Q1 2027
-- Speaking slot at one data-platform conference by Q4 2026
 
 ---
 
