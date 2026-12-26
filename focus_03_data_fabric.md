@@ -15,6 +15,7 @@ Every carrier and large agency has the same problem: **book-of-business truth is
 
 ### What I've shipped
 
+- **Production agency data platform** — consolidated policy, client and finance models, refreshed daily with automated validation.
 - **Business intelligence suite** — finance, retention, growth and service dashboards generated from YAML configs with star-schema relationships.
 - **5gVector Coverage Intelligence (private beta)** — NFIP flood risk for 694 GA ZIPs + GA DOI bulletins (115 rows) + operator carrier overlays. Isolated subpackage, 133 tests.
 - **[Pharma Redshift Migration](/03_pharma_redshift)**, **[Pharma Merger Data Integration](/04_pharma_merger)**, **[Pharma Data Migration](/05_pharma_migration)** — earlier large-scale entity-resolution and semantic-layer work in pharma, transferable to insurance.

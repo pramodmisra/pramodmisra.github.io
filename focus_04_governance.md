@@ -24,7 +24,7 @@ The pitch I bring to a CRO / CCO conversation: *"I'll let you deploy AI faster b
 - **[Impact of Machine Learning Techniques in Privacy Compliance](https://turcomat.org/index.php/turkbilmat/article/view/13130)** — peer-reviewed paper on ML in privacy compliance.
 - **[Analysis of Proposed NIST Framework on Software Supply Chain Risks](http://sersc.org/journals/index.php/IJAST/article/view/38021)** — peer-reviewed paper on regulatory-framework analysis.
 - **[IAPP Young Privacy Professional](https://web.archive.org/web/20230201231929/https://iapp.org/about/members/young-privacy-pro/)** recognition (archived page, February 2023).
-- **ACORD speaker positioning** — ACORD Connect 2026 submission positions governance as a primary thread.
+- **[ACORD Connect 2026](https://www.acord.org/ACORD-about/acord-news/2026/05/11/acord-connect-returns-in-person-uniting-the-global-insurance-industry-around-data-truth-and-trust)** — speaker, September 2026.
 
 ### Working on
 

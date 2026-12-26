@@ -42,10 +42,6 @@ Below: the projects, demos, papers, and recognition behind the five focus areas.
 
 ### Insurance AI & Automation
 
-
-
----
-
 [DocuScan AI — Enterprise Document Intelligence](https://docuscan.5gvector.com)
 <img src="images/docuscan_ai.png?raw=true"/>
 
@@ -77,6 +73,7 @@ Open reinforcement learning environment for training AI agents on insurance ente
 
 AIReturns — AI Tool ROI & Breakeven Analysis
 
+AI Tool ROI and breakeven analysis platform for insurance agencies. Models manpower savings across InsurTech tools with interactive cost inputs, FTE equivalents, 18-month projections, and combined vs. per-tool views. Built with FastAPI and React.
 
 ---
 ### Kaggle Competitions
@@ -134,6 +131,7 @@ Co-founded and served as Chief AI Officer at a health-tech startup building an a
 ---
 ### Speaking Engagements & Recognition
 
+- [ACORD Connect 2026 — Speaker (Sep 2026)](https://www.acord.org/ACORD-about/acord-news/2026/05/11/acord-connect-returns-in-person-uniting-the-global-insurance-industry-around-data-truth-and-trust)
 - [USPTO — AI Inventorship Listening Session (Apr 2023)](https://www.uspto.gov/about-us/events/ai-inventorship-listening-session-east-coast)
 - [Georgia Tech — AI for Lifetime Learning Symposium (Apr 2024)](https://c21u.gatech.edu/event/2024/04/04/ai-lifetime-learning-symposium)
 - [Georgia Tech — Knowledge Graphs Speaker](https://southbigdatahub.org/newsblog/past-data-science-education-workforce-working-group-speakers)

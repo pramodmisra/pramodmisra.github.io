@@ -22,8 +22,10 @@ Each lever gets pre/post analysis, holdout segments, instrumented telemetry — 
 
 ### What I've shipped
 
+- **Retention dashboards and revenue waterfall** — running in production, surfacing the retention lever weekly.
 - **Win-back and lead-intelligence workflows** — daily lead generation with enriched company data such as headcount growth and hiring signals. Hit-ratio lever instrumented end-to-end.
 - **Producer scorecards and at-risk client scoring** — the producer-productivity instrumentation behind the lever.
+- **AIReturns — AI Tool ROI & Breakeven Analysis** — ROI calculator modeling manpower savings across InsurTech tools. Interactive cost inputs, FTE equivalents, 18-month projections, combined vs per-tool views. The discipline of attribution applied to AI tooling itself.
 - **[TuneProtect Insurance Analytics](/02_insurance_tuneprotect)** — earlier carrier-side analytics work focused on segmentation and lifetime-value attribution.
 - **[Telecom COVID — Bandwidth Pivot Analytics](/08_telecom_covid)** — CFO-level attribution work under crisis conditions; same discipline applied to insurance ratios.
 
