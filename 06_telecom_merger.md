@@ -46,4 +46,4 @@ Performed the staged migration to AWS, then worked with key stakeholders to run 
 
 The entire migration — documentation, mapping, execution, and validation — was completed one month before the deadline. The early delivery was driven by disciplined planning, clear ownership, and continuous stakeholder communication throughout.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

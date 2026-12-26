@@ -58,4 +58,4 @@ def reconcile(source_df, target_df, key_col, check_cols):
 
 Defined primary keys across all entities, then constructed high-level conceptual data models. These models were tested, deployed, and rolled out to the broader team as the foundation for ongoing analytics.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

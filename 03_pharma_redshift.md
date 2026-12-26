@@ -50,4 +50,4 @@ Ran a structured user acceptance testing cycle with key stakeholders. Ensured al
 
 The streamlined cloud architecture eliminated redundant on-premise infrastructure costs and reduced query runtimes significantly. Active coordination across business, technology, and vendor teams was critical to realizing these savings on schedule.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

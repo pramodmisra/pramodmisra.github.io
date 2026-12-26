@@ -52,4 +52,4 @@ def flag_at_risk(customers: pd.DataFrame, model, threshold=0.6) -> pd.DataFrame:
 
 Spoke at TMForum in France on the strategic use of big data in telecoms, covering common pitfalls — data silos, governance gaps, and over-engineering — and practical paths to value extraction.
 
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [Mobile World Live Coverage](https://www.mobileworldlive.com/featured-content/top-three/vodafone-idea-exec-highlights-big-data-pitfalls) | [GitHub](https://github.com/pramodmisra)
+For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [Mobile World Live Coverage](https://www.mobileworldlive.com/featured-content/top-three/vodafone-idea-exec-highlights-big-data-pitfalls) · [GitHub](https://github.com/pramodmisra)

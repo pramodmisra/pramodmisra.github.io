@@ -58,4 +58,4 @@ def validate_anonymization(df: pd.DataFrame, geo_col="cell_id", min_users=5) -> 
 
 Proposed concrete improvements for next-generation contact tracing: incorporating behavior change data, profession-based contact matrices, and environmental factors like humidity and temperature — while acknowledging coverage gaps in regions with low smartphone penetration.
 
-For more details see [AI Hub Publication](https://aihub.org/2020/06/17/contact-tracing-using-anonymized-mobile-data/) | [LinkedIn](https://www.linkedin.com/in/pramodmisra/) | [GitHub](https://github.com/pramodmisra)
+For more details see [AI Hub Publication](https://aihub.org/2020/06/17/contact-tracing-using-anonymized-mobile-data/) · [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)
