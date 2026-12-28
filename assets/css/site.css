@@ -74,7 +74,32 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:14px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 32px;background:var(--deep);color:#d5e4e1;padding:22px var(--gutter);font-size:15px}
 .foot p{margin:0}.foot a{color:#fff;display:inline-block;padding:8px 0;margin-right:20px}
 
-.page{max-width:800px;margin:0 auto;padding:clamp(28px,5vw,64px) 20px clamp(48px,7vw,96px)}
+.page{max-width:840px;margin:0 auto;padding:clamp(28px,5vw,64px) 20px clamp(48px,7vw,96px)}
+.page h1{font-size:clamp(32px,4.4vw,52px);margin-bottom:.6em}
+.page h2{font-size:clamp(24px,2.5vw,31px);margin:2em 0 .6em}
+.page h3{font-size:20px;margin:1.7em 0 .4em}
+.page p,.page>ul,.page>ol{max-width:44em}
+.page ul:not(.links),.page ol{padding-left:1.3em}
+.page li{margin-bottom:.55em}
+.page .links li{margin:0}
+.page blockquote{margin:0 0 1.6em;padding:18px 22px;background:var(--mint);font:italic 20px/1.45 var(--serif)}
+.page blockquote p{margin:0}
+.page table{width:100%;border-collapse:collapse;margin:1.4em 0 1.8em;font-size:16px;line-height:1.45}
+.page th{text-align:left;background:var(--ground);color:#fff;padding:10px 12px;font-weight:650}
+.page td{padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+.page th a{color:#fff}
+.page pre{overflow-x:auto;background:#f0f5f4;padding:16px 18px;font-size:14px;line-height:1.5}
+.page code{font-family:ui-monospace,"Cascadia Code",Consolas,Menlo,monospace;font-size:.92em}
+.page ul.downloads{list-style:none;padding:0;margin:1.6em 0;max-width:none;background:var(--mint)}
+.page .downloads li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin:0;padding:16px 20px;border-bottom:2px solid var(--paper)}
+.page .downloads p{margin:0;flex:1 1 18em}
+.page .downloads .button{background:var(--ground);border-color:var(--ground);color:#fff}
+.page .downloads .button:hover{background:var(--deep);border-color:var(--deep)}
+.page .sheet{border:1px solid var(--rule);padding:clamp(18px,3vw,34px);margin:1.4em 0 2em}
+.page .sheet>:first-child{margin-top:0}.page .sheet>:last-child{margin-bottom:0}
+.related{padding:clamp(36px,5vw,64px) 20px}
+.related>div{max-width:800px;margin:0 auto}
+.related p{margin:0}
 
 /* px, not em: lines, bars and axis use different text sizes and must share one offset */
 @media(min-width:1000px){
@@ -91,6 +116,12 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:14px}
 @media(max-width:640px){
 .hero{grid-template-columns:minmax(0,1fr)}
 .hero img{max-height:min(100vw,440px)}
+}
+/* Tables must fit a phone: the last column usually holds the answer */
+@media(max-width:640px){
+.page table{font-size:14px;line-height:1.4}
+.page td,.page th{padding:9px 7px}
+.page td:first-child,.page th:first-child{padding-left:9px}
 }
 @media(max-width:480px){
 .top nav{gap:0 24px}

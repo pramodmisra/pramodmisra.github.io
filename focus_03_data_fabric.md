@@ -1,19 +1,19 @@
 ---
 layout: page
-title: Insurance Data Fabric
+title: The insurance data fabric
+description: One semantic layer across agency management, policy, claims and billing systems.
 permalink: /focus-data-fabric
+section: ai
 ---
-## Focus 03 — Insurance Data Fabric
+# The insurance data fabric
 
 > *Can you build the unified semantic layer my analytics, AI, and regulatory reporting all sit on top of?*
 
----
-
-### Why this is hard
+## Why this is hard
 
 Every carrier and large agency has the same problem: **book-of-business truth is scattered** across Applied Epic / Vertafore / Guidewire / mainframes / Excel, with inconsistent entity resolution between policy, client, location, and exposure. A modern lakehouse (BigQuery / Snowflake / Databricks) with **deterministic entity resolution** and a **semantic layer** is the precondition for everything else — analytics, AI, regulatory reporting, and M&A integration.
 
-### What I've shipped
+## What I've shipped
 
 - **Production agency data platform** — consolidated policy, client and finance models, refreshed daily with automated validation.
 - **Business intelligence suite** — finance, retention, growth and service dashboards generated from YAML configs with star-schema relationships.
@@ -21,16 +21,12 @@ Every carrier and large agency has the same problem: **book-of-business truth is
 - **[Pharma Redshift Migration](/03_pharma_redshift)**, **[Pharma Merger Data Integration](/04_pharma_merger)**, **[Pharma Data Migration](/05_pharma_migration)** — earlier large-scale entity-resolution and semantic-layer work in pharma, transferable to insurance.
 - **[Telecom Vodafone](/07_telecom_vodafone)**, **[Telecom Merger](/06_telecom_merger)** — book-of-business consolidation across carriers and country units, same pattern that carriers face during M&A.
 
-### Working on
+## Working on
 
 - An open index of insurance datasets, on Hugging Face and GitHub
 - A semantic-layer template (dbt + Power BI / Looker)
 - A public entity-resolution reference notebook
 
-### Market signal I track
+## Market signal I track
 
 Guidewire, Duck Creek, Applied Epic, Vertafore, Majesco, EIS, Socotra roadmaps · Snowflake insurance vertical, Databricks Lakehouse for Insurance, BigQuery insurance solutions · IVANS, AMS360, Sagitta, ACORD Forms 25/27/28 · dbt Labs, Atlan, Collibra, Alation, Monte Carlo case studies · NAIC, FEMA, SERFF, state DOI rate filings.
-
----
-
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

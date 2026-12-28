@@ -1,17 +1,15 @@
 ---
 layout: page
-title: Indicina — AI Credit Scoring
+title: AI credit scoring for Indicina, Nigeria
+description: An AI credit scoring model for small businesses, built on bank transaction data.
 permalink: /10_startup_indicina
+section: work
 ---
-## Indicina — AI-Driven Credit Scoring, Nigeria
-
-<img src="images/10_startup_indicina.jpg?raw=true"/>
-
----
+# AI credit scoring for Indicina, Nigeria
 
 Served as an analytics engineering consultant for Indicina, a credit-scoring startup based in Nigeria. The core deliverable was the "Decide" model — an AI-driven credit scoring system that evaluates small businesses using bank statement transaction data and merchant records. The model combines NLP-based transaction segmentation with predictive AI to generate forward-looking credit scores, addressing a critical gap in financial inclusion for underbanked small businesses.
 
-**1. Segment transactions using NLP models**
+## Segment transactions using NLP models
 
 Built NLP pipelines to ingest raw bank statement text and automatically categorize each transaction into meaningful segments — payroll, rent, utilities, merchant income, etc. Accurate segmentation is the foundation on which the entire scoring model depends.
 
@@ -38,7 +36,7 @@ def segment_transactions(df: pd.DataFrame, desc_col="description") -> pd.DataFra
     return df
 ```
 
-**2. Build predictive scenario models for future transactions**
+## Build predictive scenario models for future transactions
 
 After segmentation, trained AI models to project likely future transaction patterns for each business. These scenarios inform the credit score by estimating a borrower's capacity to repay under various economic conditions — not just their historical behavior.
 
@@ -61,12 +59,10 @@ def forecast_monthly_income(history: np.ndarray, horizon: int = 3) -> np.ndarray
     return np.array(forecasts)
 ```
 
-**3. Generate composite credit scores for small businesses**
+## Generate composite credit scores for small businesses
 
 Combined the segmented transaction features and forward-looking scenario outputs into a single interpretable credit score. The scoring engine was designed to be explainable — flagging the key factors driving each decision — so that both the platform and the end borrower understand the outcome.
 
-**4. Integrate with merchant transaction data**
+## Integrate with merchant transaction data
 
 Extended the model beyond bank statements to incorporate merchant-side transaction records. This dual-source approach provided a richer and more reliable signal, particularly for businesses that operate primarily through point-of-sale or invoice-based revenue.
-
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)
