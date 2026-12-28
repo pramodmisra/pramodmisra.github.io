@@ -1,17 +1,15 @@
 ---
 layout: page
-title: AWS Redshift Migration & Cost Optimization
+title: AWS Redshift migration for a North American pharma company
+description: Moving feeds, reports and dashboards from an on-premise warehouse to AWS Redshift.
 permalink: /03_pharma_redshift
+section: work
 ---
-## AWS Redshift Migration & Cost Optimization — North America Pharma Company
-
-<img src="images/03_pharma_redshift.jpg?raw=true"/>
-
----
+# AWS Redshift migration for a North American pharma company
 
 Migrated the entire data infrastructure — feeds, reports, and dashboards — from an on-premise data warehouse to AWS Redshift for one of the leading pharmaceutical companies in North America. The project required independently developing new SQL pipelines, rebuilding dashboards, and delivering tight quality-control loops — all while coordinating with business users, cross-functional teams, and external vendors. The engagement delivered approximately $1.5M in operational savings.
 
-**1. Develop new SQL pipelines for feed generation and QC**
+## Develop new SQL pipelines for feed generation and QC
 
 Designed and built SQL queries from scratch to replicate and improve upon legacy feed generation logic. Each query was paired with a corresponding quality-control check to catch schema drift, null rates, and row-count discrepancies before downstream consumption.
 
@@ -38,16 +36,14 @@ WHERE (SELECT total_rows FROM qc_check) > 0
   AND (SELECT non_null_patients FROM qc_check) = (SELECT total_rows FROM qc_check);
 ```
 
-**2. Rebuild reports and dashboards on Redshift**
+## Rebuild reports and dashboards on Redshift
 
 Translated every existing report and dashboard into the new Redshift-native environment. Worked directly with end users to validate outputs and incorporated feedback iteratively before sign-off.
 
-**3. Coordinate UAT with stakeholders across teams**
+## Coordinate UAT with stakeholders across teams
 
 Ran a structured user acceptance testing cycle with key stakeholders. Ensured all migrated reports matched expected outputs and documented any edge cases for post-migration monitoring.
 
-**4. Deliver $1.5M in operational savings**
+## Deliver $1.5M in operational savings
 
 The streamlined cloud architecture eliminated redundant on-premise infrastructure costs and reduced query runtimes significantly. Active coordination across business, technology, and vendor teams was critical to realizing these savings on schedule.
-
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

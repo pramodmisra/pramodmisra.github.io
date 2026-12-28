@@ -1,0 +1,20 @@
+- label: Speaking
+  title: ACORD Connect 2026
+  text: Speaker at the insurance data standards body's conference, September 2026.
+  url: https://www.acord.org/ACORD-about/acord-news/2026/05/11/acord-connect-returns-in-person-uniting-the-global-insurance-industry-around-data-truth-and-trust
+- label: Policy
+  title: USPTO AI Inventorship Listening Session
+  text: Invited speaker on AI policy and intellectual property, April 2023.
+  url: https://www.uspto.gov/about-us/events/ai-inventorship-listening-session-east-coast
+- label: Startup
+  title: Unifi.ai
+  text: Co-founder and Chief AI Officer. Georgia Tech CreateX 2022, covered in Forbes, Entrepreneur and Inc.
+  url: /09_startup_unifi
+- label: Research
+  title: NIST framework on software supply chain risks
+  text: One of three published papers. The others cover privacy compliance and machine vision.
+  url: http://sersc.org/journals/index.php/IJAST/article/view/38021
+- label: Competitions
+  title: Two Kaggle bronze medals
+  text: Stanford RNA 3D Folding, against 1,867 teams, and March Machine Learning Mania 2026, against 3,462.
+  url: /work

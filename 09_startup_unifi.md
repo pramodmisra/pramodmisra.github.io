@@ -1,17 +1,15 @@
 ---
 layout: page
-title: Unifi.ai — Data Privacy Platform
+title: Unifi.ai, a data privacy platform for healthcare
+description: Co-founding a startup that automated privacy compliance for healthcare firms.
 permalink: /09_startup_unifi
+section: work
 ---
-## Unifi.ai — Data Privacy Platform for Healthcare
-
-<img src="images/09_startup_unifi.jpg?raw=true"/>
-
----
+# Unifi.ai, a data privacy platform for healthcare
 
 Co-founded Unifi.ai and served as Chief AI Officer at this Atlanta-based health-tech startup. The platform was built to solve a critical gap in enterprise data privacy: most organizations invest heavily in perimeter security but neglect the encryption and compliance controls around employee document sharing and data access. Unifi.ai uses machine learning to automate PII detection, one-click encryption, and privacy impact assessments — reducing setup time to one-third of the traditional process. The company was selected into the Georgia Tech CreateX program, Google Cloud Startup Program, and Microsoft for Startups, and received coverage in Forbes, Entrepreneur, Inc., and NY Weekly.
 
-**1. Build an ML-powered PII detection and encryption engine**
+## Build an ML-powered PII detection and encryption engine
 
 Developed NLP-based machine learning models that identify personally identifiable information (names, SSNs, credit card numbers, etc.) across documents in real time. When PII is detected, the system highlights it for the admin and offers one-click encryption without requiring the end user to be a privacy expert.
 
@@ -35,11 +33,11 @@ def detect_pii(text: str) -> List[dict]:
     return findings
 ```
 
-**2. Automate privacy impact assessments (PIA)**
+## Automate privacy impact assessments (PIA)
 
 Tackled one of the biggest bottlenecks in compliance: the Privacy Impact Assessment process. Used ML to map NIST/ISO27001 framework questions to the right departments automatically, reducing the time spent on questionnaire routing and completion. Built an in-house tool with pre-built ML libraries that let users visualize data flow diagrams in hours rather than weeks.
 
-**3. Enable multi-regulation compliance with a single platform**
+## Enable multi-regulation compliance with a single platform
 
 Unifi.ai handles GDPR, CCPA, HIPAA, and other frameworks simultaneously. The platform generates standard contractual clauses, risk matrices, and compliance reports — all automatically — so companies don't need to hire separate privacy consultants for each regulation.
 
@@ -59,8 +57,8 @@ def check_compliance(org_config: dict) -> dict:
     return results
 ```
 
-**4. Publish research and gain industry recognition**
+## Publish research and gain industry recognition
 
 Co-authored a scholarly paper on the impact of machine learning techniques in privacy compliance. Contributed an opinion piece to IAPP (International Association of Privacy Professionals) on how ML can help small businesses navigate data privacy. Recognized as a Young Privacy Professional leader by IAPP.
 
-For more details see [Entrepreneur](https://www.entrepreneur.com/en-in/technology/this-platform-is-grammarly-for-data-privacy/441441) · [NY Weekly](https://nyweekly.com/tech/unifi-ai-brings-flexible-automated-solutions-to-data-privacy-compliance/) · [IAPP](https://iapp.org/news/a/how-machine-learning-can-help-small-businesses-deal-with-data-privacy-compliance/) · [Scholarly Paper](https://turcomat.org/index.php/turkbilmat/article/view/13130) · [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)
+More: [Entrepreneur](https://www.entrepreneur.com/en-in/technology/this-platform-is-grammarly-for-data-privacy/441441) · [NY Weekly](https://nyweekly.com/tech/unifi-ai-brings-flexible-automated-solutions-to-data-privacy-compliance/) · [IAPP](https://iapp.org/news/a/how-machine-learning-can-help-small-businesses-deal-with-data-privacy-compliance/) · [Scholarly Paper](https://turcomat.org/index.php/turkbilmat/article/view/13130)

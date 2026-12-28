@@ -1,0 +1,9 @@
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title }}</a>
+  <nav aria-label="Main">
+    {%- for item in site.data.site_nav %}
+    <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.section == item.section %} aria-current="true"{% endif %}>{{ item.title }}{% if item.more %}<span> {{ item.more }}</span>{% endif %}</a>
+    {%- endfor %}
+  </nav>
+</header>

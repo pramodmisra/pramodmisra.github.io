@@ -1,4 +1,13 @@
 ---
 layout: default
 ---
+<article class="page">
 {{ content }}
+</article>
+{%- if page.section == 'quantum' %}
+<nav class="related quantum" aria-label="More on quantum readiness"><div><h2>More on quantum readiness</h2>{% include link-list.html items=site.data.quantum %}</div></nav>
+{%- elsif page.section == 'ai' and page.url != '/ai-in-insurance' %}
+<nav class="related ai" aria-label="More on AI in insurance"><div><h2>More on AI in insurance</h2>{% include link-list.html items=site.data.focus %}</div></nav>
+{%- elsif page.section == 'work' and page.url != '/work' %}
+<nav class="related quantum" aria-label="Back to all work"><div><p><a href="{{ '/work' | relative_url }}">See all work</a></p></div></nav>
+{%- endif %}

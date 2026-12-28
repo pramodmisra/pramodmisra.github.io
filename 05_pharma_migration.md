@@ -1,17 +1,15 @@
 ---
 layout: page
-title: Report Migration & Cross-Timezone Documentation
+title: Report migration across three time zones for a global pharma company
+description: Report migration, data mapping and documentation for a global pharmaceutical company.
 permalink: /05_pharma_migration
+section: work
 ---
-## Report Migration & Cross-Timezone Documentation — Global Pharma Company
-
-<img src="images/05_pharma_migration.jpg?raw=true"/>
-
----
+# Report migration across three time zones for a global pharma company
 
 Led the report migration, data process mapping, and end-to-end documentation effort for one of the largest global pharmaceutical companies. The work spanned teams across three different time zones, demanding tight coordination, clear communication protocols, and meticulous quality control to ensure nothing fell through the cracks during the transition.
 
-**1. Build existing definitions and map data variables to cost elements**
+## Build existing definitions and map data variables to cost elements
 
 Worked with teams across geographies to catalogue every data variable in use, map each one to the relevant cost elements in the reporting structure, and document the relationships. This became the single source of truth for the migration.
 
@@ -30,11 +28,11 @@ def export_variable_map(mappings: list, output_path: str):
     print(f"Exported {len(df)} mappings → {output_path}")
 ```
 
-**2. Create data flow diagrams and process maps**
+## Create data flow diagrams and process maps
 
 Produced detailed data flow diagrams for each reporting function — showing source systems, transformation logic, and final outputs. These were designed for end users, not just engineers, so clarity and accessibility were prioritized.
 
-**3. Deliver end-to-end quality control on existing data**
+## Deliver end-to-end quality control on existing data
 
 Ran systematic QC across all data points before and after migration. Caught and resolved discrepancies in aggregation logic, date handling, and currency conversions — issues that commonly surface in multi-region pharma environments.
 
@@ -53,8 +51,6 @@ def qc_summary(regions: dict) -> pd.DataFrame:
     return pd.DataFrame(rows)
 ```
 
-**4. Create "how-to" guides for critical roles**
+## Create "how-to" guides for critical roles
 
 Authored a set of role-specific "how-to" documents so that day-to-day users could operate confidently on the new system without dependency on the migration team. These guides covered report generation, filter logic, and common troubleshooting steps.
-
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)

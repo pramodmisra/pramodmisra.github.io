@@ -1,0 +1,66 @@
+---
+layout: page
+title: Quantum readiness regulator tracker for insurance
+description: What insurance regulators have said about post-quantum cryptography, and whether each one is a rule, an expectation or advice.
+permalink: /quantum-readiness-regulators
+section: quantum
+date: 2026-12-28
+last_modified_at: 2026-12-28
+seo:
+  type: Article
+---
+# What regulators have said
+
+*Last verified December 24 to 28, 2026. This is research, not legal advice.*
+
+I found no US rule that gives a private insurance firm a deadline for quantum-safe encryption. What exists is advice, plus older duties that the advice now points to. Canada and Germany have gone further.
+
+## If you're a small New York firm
+
+You may have a limited exemption from New York's cybersecurity rule, Part 500. You qualify by meeting any one test: fewer than 20 employees and contractors, under $7.5 million in revenue in each of the last three years, or under $15 million in assets. Affiliates count ([500.19](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.19)).
+
+The exemption doesn't remove everything. "Still applies" is my reading: these sections aren't on the list of exempted ones.
+
+| Section | What it asks for | With the exemption |
+|---|---|---|
+| [500.9](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.9) | A risk assessment, updated at least once a year | Still applies |
+| [500.11](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.11) | A policy for checking vendors' security | Still applies |
+| [500.13(a)](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.13) | An asset inventory. Cryptography isn't a listed field | Still applies |
+| [500.15](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.15) | A written encryption policy that meets industry standards | **Exempt** |
+| [500.17(b)](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.17) | A yearly filing by April 15 | Still applies |
+
+## United States
+
+| Who | What it says | Force |
+|---|---|---|
+| New York DFS, December 3, 2026 | Use your asset inventory to find cryptography, consider the risk in your risk assessment, and consider your vendors ([letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)) | Advice. No deadline |
+| New York DFS, September 10, 2026 | Names quantum advances as an example of an emerging risk ([guidance](https://www.dfs.ny.gov/industry_guidance/industry_letters/il20260910-cyber-risk-assessment)) | Guidance. Says it creates no new obligations |
+| NAIC model law #668 | Protect data "by encryption or other appropriate means", review safeguards yearly and check vendors ([model law](https://content.naic.org/sites/default/files/model-law-668.pdf)). Adopted in [28 jurisdictions](https://content.naic.org/sites/default/files/government-affairs-brief-data-security-model-law.pdf). New York and Georgia aren't among them | Law where a state adopted it. Check your state's version |
+| NIST, October 27, 2026 | Deprecates RSA and elliptic curve after 2030 and disallows them after 2035 ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) | Federal guidance, widely followed |
+| NIST, December 3, 2026 | A "revised and more aggressive" timeline is coming ([statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)) | Notice. No new dates yet |
+| White House, June 22, 2026 | Quantum-safe key exchange by the end of 2030 and signatures by the end of 2031, on the most sensitive systems ([EO 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/)) | Binds federal agencies only |
+| FDIC, December 1, 2026 | Asks about bank IT exams, and mentions this transition ([request](https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams)) | Questions to the public until January 15, 2027. Banks, not insurers |
+
+The NAIC's cybersecurity working group planned meetings on quantum risk in August 2026 ([minutes](https://content.naic.org/sites/default/files/national_meeting/29-minutes-hcmte.pdf)). I've found no guidance from it since.
+
+## Other countries
+
+| Who | What it says | Force |
+|---|---|---|
+| Canada, OSFI, December 11, 2026 | Institutions, including insurers, should "immediately accelerate" ([letter](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration)) | Supervisory expectation |
+| Germany, BaFin, December 7, 2026 | A roadmap approved by management by June 30, 2027, a full inventory by the end of 2028, critical systems and long-lived data by the end of 2030, and the rest by the end of 2035 ([notice, in German](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)) | Supervisory expectation for firms under the EU's DORA rules, which cover insurers except the smallest. Dates may move earlier |
+| European Supervisory Authorities, September 23, 2026 | Plan and prepare for quantum risk ([update](https://www.esma.europa.eu/sites/default/files/2026-09/JC_2026_29_JC_update_on_risks_and_vulnerabilities_autumn_2026.pdf)) | Recommendation. No date for firms |
+| Switzerland, FINMA, July 9, 2026 | Have a roadmap by mid-2027 ([guidance](https://finma.ch/en/news/2026/07/20260709-mm-am-05-26)) | Recommendation |
+| Singapore, MAS, November 2026 | Plan by the end of 2027, critical systems by the end of 2030, the rest by the end of 2034 ([paper](https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/p019-2026-november-2026-consultation-paper-on-quantumsafe-migration-guidance-and-timelines-for-the-f.pdf)) | Proposal, not binding |
+| UK, Bank of England, PRA and FCA, November 19, 2026 | Describes effective practices, and doesn't name insurers ([practices](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing)) | Not a formal expectation |
+| G7 Cyber Expert Group, January 2026 | Aims at 2035 overall ([roadmap](https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf)) | Says it sets no regulatory expectations |
+
+## What the industry says
+
+A report by KPMG, Lloyd's of London and QuantumBasel calls long-term confidentiality "the sharpest exposure for insurers", most of all for health data. It recommends an inventory and a roadmap ([report](https://www.lloyds.com/insights/risk-reports/insurance-insights-quantum-computing-2026)). It sets no deadline, and I found no advice in it aimed at brokers or MGAs.
+
+## What changed
+
+- **December 28, 2026:** page published. Added NIST's December 3 notice, the European authorities' update and the Lloyd's report. Read BaFin's notice in the original German.
+
+Seen something I've missed? [Message me on LinkedIn](https://www.linkedin.com/in/pramodmisra/).

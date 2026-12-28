@@ -1,0 +1,16 @@
+# "more" is the part of the label hidden on phones.
+# "section" matches the section set at the top of each page.
+- title: Quantum
+  more: readiness
+  url: /quantum-readiness
+  section: quantum
+- title: AI
+  more: in insurance
+  url: /ai-in-insurance
+  section: ai
+- title: Work
+  url: /work
+  section: work
+- title: About
+  url: /about
+  section: about

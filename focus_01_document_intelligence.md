@@ -1,19 +1,19 @@
 ---
 layout: page
-title: Document Intelligence at Scale
+title: Document intelligence at scale
+description: Turning insurance documents such as COIs, loss runs and medical records into governed data.
 permalink: /focus-document-intelligence
+section: ai
 ---
-## Focus 01 — Document Intelligence at Scale
+# Document intelligence at scale
 
 > *Can you build the pipeline that turns COIs, dec pages, endorsements, loss runs, SOVs, and medical records into governed data my underwriters and adjusters can actually trust?*
 
----
+## Why this matters
 
-### Why this matters
+More than **80% of the information that drives underwriting, claims, and servicing** lives in COIs, dec pages, endorsements, loss runs, SOVs, and medical records. Getting it right takes extraction pipelines with **ACORD-aligned schemas**, full lineage from raw page to decision, and **E&O-grade accuracy thresholds**. The work is measurable on cycle time, straight-through processing rate, and re-keying labor eliminated.
 
-More than **80% of the information that drives underwriting, claims, and servicing** lives in COIs, dec pages, endorsements, loss runs, SOVs, and medical records. Owning this means deploying extraction pipelines with **ACORD-aligned schemas**, full lineage from raw page to decision, and **E&O-grade accuracy thresholds**. The work is measurable on cycle time, straight-through processing rate, and re-keying labor eliminated.
-
-### What I've shipped
+## What I've shipped
 
 - **COI Compliance Scanner** — LlamaParse + Claude Vision extract structured fields from a Certificate of Insurance, then a deterministic Python rules engine returns a coverage verdict.
 - **[unifi.ai](https://unifi.ai)** — rate intelligence for P&C pricing, built on public rate filings. Its filing reader extracts the elements of the actuarial justification with the page each came from.
@@ -22,16 +22,12 @@ More than **80% of the information that drives underwriting, claims, and servici
 - **Six-layer architecture** — Intake / Understanding / Decision / Action / Truth / Guardrail. Used in production and reusable across document types. See [Focus 02](/focus-reference-architecture) for the architecture detail.
 - **ACORD Student Challenge** — runner-up. Recognition from the standards body whose forms power the entire industry.
 
-### Working on
+## Working on
 
 - Loss runs and SOVs as new document types, with a medical-record extraction pilot to follow
 - A published accuracy scorecard and an open benchmark for insurance document extraction
 - An MCP server for COI parsing
 
-### Market signal I track
+## Market signal I track
 
 Hyperscience · Indico Data · Roots Automation · Send · Convr · Cytora · Federato · Ushur · Sixfold · ACORD Forms Working Group · IVANS releases · NAIC SERFF · Applied Epic, Vertafore AMS360/Sagitta, EZLynx, HawkSoft document capabilities · Verisk and CCC Intelligent Solutions earnings on document AI.
-
----
-
-For more details see [LinkedIn](https://www.linkedin.com/in/pramodmisra/) · [GitHub](https://github.com/pramodmisra)
