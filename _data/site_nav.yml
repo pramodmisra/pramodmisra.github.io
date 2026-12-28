@@ -1,0 +1,17 @@
+# "more" is the part of the label hidden on phones.
+# "match" is a piece of the address that marks the menu item as current.
+- title: Quantum
+  more: readiness
+  url: /quantum-readiness
+  match: /quantum-readiness
+- title: AI
+  more: in insurance
+  url: /ai-in-insurance
+  match: /ai-in-insurance
+  also: /focus-
+- title: Work
+  url: /work
+  match: /work
+- title: About
+  url: /about
+  match: /about

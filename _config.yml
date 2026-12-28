@@ -1,12 +1,19 @@
-title: Pramod Misra # your name (or website title) here
-logo: "/images/Pramod_Misra picture .png?raw=true" # your photo (or logo) here
-description: > # site subtitle — shown in header
-  Director of Data Analytics
-  <br><br>
-  AI/analytics operator at the intersection of insurance domain depth and production AI.
-  <br><br>
-  <a href="https://www.linkedin.com/in/pramodmisra/">LinkedIn</a> &middot; <a href="https://github.com/pramodmisra">GitHub</a>
+title: Pramod Misra
+tagline: AI and quantum-safe security for insurance
+description: >-
+  Pramod Misra builds AI systems for insurance operations and tracks what the move
+  to quantum-safe encryption means for agencies, MGAs and carriers.
+url: https://pramodmisra.github.io
+lang: en-US
+author:
+  name: Pramod Misra
+linkedin: https://www.linkedin.com/in/pramodmisra/
+github_profile: https://github.com/pramodmisra
 
-remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-- jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - LICENSE
