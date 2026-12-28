@@ -13,7 +13,7 @@ Co-founded Unifi.ai and served as Chief AI Officer at this Atlanta-based health-
 
 **1. Build an ML-powered PII detection and encryption engine**
 
-Developed NLP-based machine learning models that identify personally identifiable information (names, SSNs, credit card numbers, etc.) across documents in real time. When PII is detected, the system highlights it for the admin and offers one-click encryption using SHA-256 — the industry gold standard — without requiring the end user to be a privacy expert.
+Developed NLP-based machine learning models that identify personally identifiable information (names, SSNs, credit card numbers, etc.) across documents in real time. When PII is detected, the system highlights it for the admin and offers one-click encryption without requiring the end user to be a privacy expert.
 
 ```python
 # Example: PII detection pipeline skeleton

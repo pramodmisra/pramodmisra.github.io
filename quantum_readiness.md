@@ -6,9 +6,9 @@ permalink: /quantum-readiness
 ---
 ## Quantum Readiness for Insurance Firms
 
-*Last verified December 24, 2026. This is research, not legal advice.*
+*Last verified December 24, 2026. NIST dates rechecked December 28. This is research, not legal advice.*
 
-The encryption behind your website, your VPN and your vendors' portals is being replaced. NIST, which sets the federal standards, will deprecate RSA and elliptic-curve cryptography after 2030 and disallow it after 2035 ([NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)). I found no US deadline that binds a private insurance firm directly. New York's regulator has still told the firms it oversees to start looking now ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)).
+The encryption behind your website, your VPN and your vendors' portals is being replaced. NIST, which sets the federal standards, plans to deprecate RSA and elliptic-curve cryptography after 2030 and disallow it after 2035 ([NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)). Treat those as outer limits: on December 3, NIST said it "will soon release a revised and more aggressive deprecation timeline" ([NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)). I found no US deadline that binds a private insurance firm directly. New York's regulator has still told the firms it oversees to start looking now ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)).
 
 My view: a small agency doesn't need to buy anything yet. It needs a list of where its encryption lives, and a written answer from each major vendor.
 
@@ -17,9 +17,9 @@ My view: a small agency doesn't need to buy anything yet. It needs a list of whe
 | When | What changes | Who it binds |
 |---|---|---|
 | End of 2030 | Quantum-safe key exchange on the most sensitive systems | US federal agencies ([EO 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/)) |
-| After 2030 | RSA and elliptic curve deprecated | NIST standards ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) |
+| After 2030, under revision | RSA and elliptic curve deprecated | NIST standards ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) |
 | End of 2031 | Quantum-safe signatures on the same systems | US federal agencies ([EO 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/)) |
-| After 2035 | RSA and elliptic curve disallowed | NIST standards ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) |
+| After 2035, under revision | RSA and elliptic curve disallowed | NIST standards ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) |
 
 The G7's roadmap for the financial sector also aims at 2035, and says it sets no regulatory expectations ([G7](https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf)). Canada has gone further. On December 11 its regulator told the institutions it supervises, insurers included, to "immediately accelerate" the move ([OSFI](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration)).
 
@@ -54,6 +54,7 @@ Post-quantum cryptography is software that runs on the networks you already have
 ### What I'm watching
 
 - **January 15, 2027:** comments close on the FDIC's questions about bank IT exams, which mention this transition ([FDIC](https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams)).
+- **No date given:** NIST's revised, faster timeline for retiring RSA and elliptic curve ([NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)).
 - **Around March 19, 2027:** CISA and NIST are due to say what a cryptographic inventory should contain at minimum ([EO 14412](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/)).
 
 If you own compliance at an agency, MGA or small carrier, I'd like to know what you did about the December letter, including nothing. [Message me on LinkedIn](https://www.linkedin.com/in/pramodmisra/).
