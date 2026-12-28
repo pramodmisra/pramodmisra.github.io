@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Quantum readiness regulator tracker for insurance
-description: What insurance regulators have said about post-quantum cryptography, and whether each one is a rule, an expectation or advice.
+title: Which regulators have set post-quantum deadlines for insurers?
+description: No US regulator has, as of December 2026. Germany expects a roadmap by June 2027. What each regulator said, and whether it's a rule or advice.
 permalink: /quantum-readiness-regulators
 section: quantum
 date: 2026-12-28
@@ -9,17 +9,17 @@ last_modified_at: 2026-12-28
 seo:
   type: Article
 ---
-# What regulators have said
+# Which regulators have set post-quantum deadlines for insurers?
 
 *Last verified December 24 to 28, 2026. This is research, not legal advice.*
 
-I found no US rule that gives a private insurance firm a deadline for quantum-safe encryption. What exists is advice, plus older duties that the advice now points to. Canada and Germany have gone further.
+**In the United States, none that I've found as of December 28, 2026.** What exists is advice, plus older duties the advice now points to. Germany has gone furthest: BaFin expects firms under the EU's DORA rules, including insurers except the smallest, to have a roadmap by June 30, 2027 and critical systems moved by the end of 2030 ([notice, in German](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)). Canada's regulator told insurers to "immediately accelerate" ([OSFI](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration)).
 
 ## If you're a small New York firm
 
 You may have a limited exemption from New York's cybersecurity rule, Part 500. You qualify by meeting any one test: fewer than 20 employees and contractors, under $7.5 million in revenue in each of the last three years, or under $15 million in assets. Affiliates count ([500.19](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.19)).
 
-The exemption doesn't remove everything. "Still applies" is my reading: these sections aren't on the list of exempted ones.
+The exemption doesn't remove everything. These are the sections that touch encryption, taken from the regulator's own list ([DFS](https://www.dfs.ny.gov/cybersecurity/exemptions)). Others still apply too, such as multi-factor login and training. See [all nine](/nydfs-small-firm-exemption).
 
 | Section | What it asks for | With the exemption |
 |---|---|---|
@@ -34,6 +34,7 @@ The exemption doesn't remove everything. "Still applies" is my reading: these se
 | Who | What it says | Force |
 |---|---|---|
 | New York DFS, December 3, 2026 | Use your asset inventory to find cryptography, consider the risk in your risk assessment, and consider your vendors ([letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)) | Advice. No deadline |
+| New York Governor, December 14, 2026 | Describes the December 3 letter as "directing" insurers to map their cryptography, update risk assessments and check vendors ([release](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261214)) | A press release. The letter itself says "should" |
 | New York DFS, September 10, 2026 | Names quantum advances as an example of an emerging risk ([guidance](https://www.dfs.ny.gov/industry_guidance/industry_letters/il20260910-cyber-risk-assessment)) | Guidance. Says it creates no new obligations |
 | NAIC model law #668 | Protect data "by encryption or other appropriate means", review safeguards yearly and check vendors ([model law](https://content.naic.org/sites/default/files/model-law-668.pdf)). Adopted in [28 jurisdictions](https://content.naic.org/sites/default/files/government-affairs-brief-data-security-model-law.pdf). New York and Georgia aren't among them | Law where a state adopted it. Check your state's version |
 | NIST, October 27, 2026 | Deprecates RSA and elliptic curve after 2030 and disallows them after 2035 ([IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)) | Federal guidance, widely followed |
@@ -61,6 +62,6 @@ A report by KPMG, Lloyd's of London and QuantumBasel calls long-term confidentia
 
 ## What changed
 
-- **December 28, 2026:** page published. Added NIST's December 3 notice, the European authorities' update and the Lloyd's report. Read BaFin's notice in the original German.
+- **December 28, 2026:** page published, then updated the same day. Added the Governor's December 14 release and the regulator's own list for exempt firms, which confirms what this page had given as my reading.
 
 Seen something I've missed? [Message me on LinkedIn](https://www.linkedin.com/in/pramodmisra/).

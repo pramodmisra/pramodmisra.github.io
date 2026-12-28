@@ -3,7 +3,7 @@
 Source for [pramodmisra.github.io](https://pramodmisra.github.io): AI and quantum-safe security for insurance.
 
 - Pages are Markdown files in this folder. The home page is `index.html`.
-- Menus, link lists and the home page proof points live in `_data/`.
+- Menus, link lists and the home page proof points live in `_data/` (the landing page lists are in `credentials.yml`).
 - The design is one stylesheet, `assets/css/site.css`, with layouts in `_layouts/` and `_includes/`.
 - GitHub Pages builds the site from `main`.
 

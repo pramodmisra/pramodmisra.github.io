@@ -1,12 +1,15 @@
-- title: The guide
+- title: Does New York require it?
   url: /quantum-readiness
-  text: What's changing, what New York said, and five steps in order.
+  text: The guide. What New York said, the dates that matter and five steps in order.
+- title: What still applies to a small firm?
+  url: /nydfs-small-firm-exemption
+  text: Nine duties the limited exemption doesn't remove.
 - title: The free kit
   url: /quantum-readiness-kit
   text: An encryption inventory, a vendor letter and risk assessment wording.
-- title: Regulator tracker
+- title: Which regulators have set deadlines?
   url: /quantum-readiness-regulators
   text: Who has said what, and whether it's a rule or a recommendation.
-- title: Settings to check
+- title: Is it already on by default?
   url: /quantum-readiness-settings
-  text: Where quantum-safe connections are already on, and where you must turn them on.
+  text: Windows Server, AWS, Azure, Cloudflare and browsers.

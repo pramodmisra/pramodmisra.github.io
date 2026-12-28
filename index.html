@@ -1,42 +1,23 @@
 ---
 layout: default
-description: I build AI systems for insurance operations, and I track what the move to quantum-safe encryption means for agencies, MGAs and carriers.
-seo:
-  type: Person
-  name: Pramod Misra
-  links:
-    - https://www.linkedin.com/in/pramodmisra/
-    - https://github.com/pramodmisra
-    - https://huggingface.co/pramodmisra
+description: Pramod Misra is a Director of Data Analytics working in insurance, on AI systems and on quantum-safe security for agencies, MGAs and carriers.
+section: about
+last_modified_at: 2026-12-28
+redirect_from:
+  - /about
 ---
+{% include profile-data.html %}
 <section class="hero">
   <div class="hero-text">
-    <h1>Making AI and quantum-safe security workable in insurance</h1>
-    <p>I'm Pramod Misra, a Director of Data Analytics. I build AI systems for insurance operations, and I track what the move to quantum-safe encryption means for agencies, MGAs and carriers.</p>
+    <h1>Pramod Misra</h1>
+    <p class="claim">I make AI and quantum-safe security workable in insurance.</p>
+    <p>I'm a Director of Data Analytics working in insurance. I build AI systems that read insurance documents and hand the decisions to rules a person can audit. I also research what the move to quantum-safe encryption asks of insurance firms, especially smaller ones.</p>
     <p class="actions">
       <a class="button" href="{{ '/quantum-readiness-kit' | relative_url }}">Get the free quantum kit</a>
-      <a class="button quiet" href="{{ '/ai-in-insurance' | relative_url }}">See the AI work</a>
+      <a class="button quiet" href="{{ site.linkedin }}">Message me on LinkedIn</a>
     </p>
   </div>
   <img src="{{ '/images/pramod-misra.jpg' | relative_url }}" width="640" height="818" alt="Portrait of Pramod Misra">
-</section>
-
-<section class="secret">
-  <div class="secret-intro">
-    <h2>Some of what you send today must stay secret past 2035</h2>
-    <p>The encryption most firms rely on is being retired. Traffic recorded today could be opened years from now, so what matters is how long each kind of data stays sensitive.</p>
-  </div>
-  <figure>
-    <div class="chart" role="img" aria-label="Timeline from 2027 to 2045. Last week's quote is sensitive only briefly. Medical files in claim folders and Social Security numbers stay sensitive for decades, past the 2030 and 2035 dates when RSA and elliptic-curve encryption are deprecated and then disallowed.">
-      <div class="mark m30"><b>After 2030</b> deprecated</div>
-      <div class="mark m35"><b>After 2035</b> disallowed</div>
-      <div class="row"><span>Last week's quote</span><i class="bar short"></i></div>
-      <div class="row"><span>Medical files in claim folders</span><i class="bar long"></i></div>
-      <div class="row"><span>Social Security numbers</span><i class="bar long"></i></div>
-      <div class="axis"><span>2027</span><span>2045</span></div>
-    </div>
-    <figcaption>Dates are NIST's for RSA and elliptic-curve encryption (<a href="https://csrc.nist.gov/pubs/ir/8547/final">IR 8547</a>). On December 3, 2026, NIST said a <a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security">faster timeline</a> is coming. Bar lengths are my judgment, not a standard.</figcaption>
-  </figure>
 </section>
 
 <div class="pillars">
@@ -52,13 +33,28 @@ seo:
   </section>
 </div>
 
-<section class="proof">
-  <h2>Where this comes from</h2>
-  <dl>
-    {%- for item in site.data.proof %}
-    <div><dt>{{ item.label }}</dt><dd><a href="{{ item.url | relative_url }}">{{ item.title }}</a> {{ item.text }}</dd></div>
-    {%- endfor %}
-  </dl>
+<section class="stance">
+  <h2>What I bring to the quantum question</h2>
+  <div>
+    <p>I'm not a cryptographer, and I don't design or test algorithms. I read the standards, the regulations and the vendors' own documentation, and turn them into steps an insurance firm can follow.</p>
+    <p>Each claim links to its source, and I say so when I couldn't confirm something. If you find a mistake, tell me and I'll correct it.</p>
+    <p>Before this I co-founded <a href="{{ '/09_startup_unifi' | relative_url }}">Unifi.ai</a>, a privacy compliance startup in Georgia Tech's CreateX 2022 group, and served as its Chief AI Officer. Earlier I led analytics at <a href="{{ '/07_telecom_vodafone' | relative_url }}">Vodafone</a> and ran data platform projects for <a href="{{ '/02_insurance_tuneprotect' | relative_url }}">insurance</a>, <a href="{{ '/03_pharma_redshift' | relative_url }}">pharma</a> and <a href="{{ '/06_telecom_merger' | relative_url }}">telecom</a> companies.</p>
+  </div>
+</section>
+
+<section class="record">
+  <h2>Speaking, papers and press</h2>
+  <div class="columns">
+    <div>
+      {% include credit-list.html heading="Speaking" items=site.data.credentials.speaking %}
+      {% include credit-list.html heading="Service and recognition" items=site.data.credentials.service %}
+      {% include credit-list.html heading="Videos" items=site.data.credentials.videos %}
+    </div>
+    <div>
+      {% include credit-list.html heading="Papers and articles" items=site.data.credentials.papers %}
+      {% include credit-list.html heading="In the press" items=site.data.credentials.press %}
+    </div>
+  </div>
 </section>
 
 <section class="contact">

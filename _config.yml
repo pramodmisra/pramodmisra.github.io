@@ -9,10 +9,17 @@ author:
   name: Pramod Misra
 linkedin: https://www.linkedin.com/in/pramodmisra/
 github_profile: https://github.com/pramodmisra
+# Other pages about the same person, for search engines.
+profiles:
+  - https://www.linkedin.com/in/pramodmisra/
+  - https://github.com/pramodmisra
+  - https://huggingface.co/pramodmisra
+  - https://www.kaggle.com/pramodmisra2020
 
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 # Picture shown when a page is shared, unless the page sets its own.
 defaults:
