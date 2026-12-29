@@ -7,7 +7,7 @@ section: work
 ---
 # Unifi.ai, a data privacy platform for healthcare
 
-Co-founded Unifi.ai and served as Chief AI Officer at this Atlanta-based health-tech startup. The platform was built to solve a critical gap in enterprise data privacy: most organizations invest heavily in perimeter security but neglect the encryption and compliance controls around employee document sharing and data access. Unifi.ai uses machine learning to automate PII detection, one-click encryption, and privacy impact assessments — reducing setup time to one-third of the traditional process. The company was selected into the Georgia Tech CreateX program, Google Cloud Startup Program, and Microsoft for Startups, and received coverage in Forbes, Entrepreneur, Inc., and NY Weekly.
+Co-founded Unifi.ai and served as Chief AI Officer at this Atlanta-based health-tech startup. The platform was built to solve a critical gap in enterprise data privacy: most organizations invest heavily in perimeter security but neglect the encryption and compliance controls around employee document sharing and data access. Unifi.ai uses machine learning to automate PII detection, one-click encryption, and privacy impact assessments — reducing setup time to one-third of the traditional process. The company was selected into the Georgia Tech CreateX program, Google Cloud Startup Program, and Microsoft for Startups, and received coverage in Forbes, Entrepreneur, Inc., and NY Weekly. Its product Privily won a Bronze Stevie at the [2023 American Business Awards](https://blog.stevieawards.com/hubfs/ABA23/ABA23ProgramBook.pdf#page=26), in the business-to-business products category.
 
 ## Build an ML-powered PII detection and encryption engine
 
