@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Quantum readiness for insurance firms
-description: What post-quantum cryptography means for insurance agencies, MGAs and small carriers, with sourced dates and five steps to start.
+title: Does New York require post-quantum encryption for insurance firms?
+description: No, not as of December 2026. What New York's regulator said, the dates that matter, and five steps for insurance agencies, MGAs and small carriers.
 permalink: /quantum-readiness
 section: quantum
 date: 2026-12-24
@@ -9,15 +9,19 @@ last_modified_at: 2026-12-28
 seo:
   type: Article
 ---
-# Quantum readiness for insurance firms
+# Does New York require post-quantum encryption for insurance firms?
 
-*Last verified December 24, 2026. NIST timeline rechecked December 28. This is research, not legal advice.*
+*Last verified December 24 to 28, 2026. This is research, not legal advice.*
 
-The encryption behind your website, your VPN and your vendors' portals is being replaced. NIST, which sets the federal standards, plans to deprecate RSA and elliptic-curve cryptography after 2030 and disallow it after 2035 ([NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)). Treat those as outer limits: on December 3, NIST said it "will soon release a revised and more aggressive deprecation timeline" ([NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)). I found no US deadline that binds a private insurance firm directly. New York's regulator has still told the firms it oversees to start looking now ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)).
+**No.** As of December 28, 2026, New York's cybersecurity rule has no post-quantum requirement, and its regulator's December 3 letter sets no deadline ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)). The letter does tell regulated firms to start preparing, using the asset inventory and risk assessment they already owe. I found no US deadline that binds a private insurance firm directly.
+
+The encryption behind your website, your VPN and your vendors' portals is being replaced all the same. NIST, which sets the federal standards, plans to deprecate RSA and elliptic-curve cryptography after 2030 and disallow it after 2035 ([NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final)). Treat those as outer limits: on December 3, NIST said it "will soon release a revised and more aggressive deprecation timeline" ([NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)).
 
 My view: a small agency doesn't need to buy anything yet. It needs a list of where its encryption lives, and a written answer from each major vendor.
 
 The [free kit](/quantum-readiness-kit) has a worksheet for the list and a letter for the vendors. The [regulator tracker](/quantum-readiness-regulators) shows who has said what, and [settings to check](/quantum-readiness-settings) covers the connections you run yourself.
+
+{% include secrecy-chart.html %}
 
 ## The dates
 
@@ -32,9 +36,9 @@ The G7's roadmap for the financial sector also aims at 2035, and says it sets no
 
 ## What New York actually said
 
-The December 3 letter is advice, with no deadline. It points to two parts of the state's cybersecurity rule, Part 500: use your asset inventory (500.13) to find where cryptography is used, and consider the risk in your risk assessment (500.9). It also says to consider what your service providers are doing ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)). One law firm's analysis ties it to the vendor and encryption sections as well ([Sidley](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/)).
+The December 3 letter is worded as advice. Firms "should utilize" their asset inventory (500.13) to find where cryptography is used. The Department "strongly recommends" considering the risk in the risk assessment (500.9). And firms "should consider third-party risk" ([NYDFS letter](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography)). One law firm's analysis ties it to the vendor and encryption sections as well ([Sidley](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/)). Eleven days later, the Governor's office went further and described the letter as "directing" insurers and others to do these things ([release](https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261214)).
 
-Small firms should read their exemption closely. You qualify with fewer than 20 employees and contractors, or under $7.5 million in revenue in each of the last three years, or under $15 million in assets. That removes the encryption section (500.15). By my reading, you still owe the risk assessment, the vendor policy and the asset inventory ([500.19](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.19)).
+Small firms aren't out of its reach. The limited exemption removes the encryption section (500.15), but the regulator's own list keeps the risk assessment, the vendor policy and the asset inventory ([DFS](https://www.dfs.ny.gov/cybersecurity/exemptions)). I've set out [all nine duties that still apply](/nydfs-small-firm-exemption).
 
 There's a catch. The rule's list of inventory fields doesn't include cryptography ([500.13](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.13)). Neither does the state's [small-firm checklist](https://www.dfs.ny.gov/industry_guidance/cybersecurity/pt500_require_checklist_regulated_entities_limited_exemptions) or its [program template](https://www.dfs.ny.gov/cybersecurity/Program-Template). You'll have to add that column yourself.
 

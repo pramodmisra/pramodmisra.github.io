@@ -1,0 +1,6 @@
+<h3>{{ include.heading }}</h3>
+<ul>
+  {%- for item in include.items %}
+  <li>{% if item.url %}<a href="{{ item.url | relative_url | escape }}">{{ item.title }}</a>{% else %}<b>{{ item.title }}</b>{% endif %} <span>{{ item.text }}</span></li>
+  {%- endfor %}
+</ul>

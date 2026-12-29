@@ -11,7 +11,7 @@ section: ai
 
 ## Why this matters
 
-More than **80% of the information that drives underwriting, claims, and servicing** lives in COIs, dec pages, endorsements, loss runs, SOVs, and medical records. Getting it right takes extraction pipelines with **ACORD-aligned schemas**, full lineage from raw page to decision, and **E&O-grade accuracy thresholds**. The work is measurable on cycle time, straight-through processing rate, and re-keying labor eliminated.
+Much of the information that drives underwriting, claims and servicing lives in COIs, dec pages, endorsements, loss runs, SOVs, and medical records. Getting it right takes extraction pipelines with **ACORD-aligned schemas**, full lineage from raw page to decision, and **E&O-grade accuracy thresholds**. The work is measurable on cycle time, straight-through processing rate, and re-keying labor eliminated.
 
 ## What I've shipped
 

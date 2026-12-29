@@ -9,9 +9,9 @@ section: ai
 
 > *Can you make compliance a paved road instead of a gate so we can actually deploy AI?*
 
-## Why this is the fastest-rising board concern
+## What good AI governance covers
 
-This is the fastest-rising board-level concern, and **most carriers are under-resourced** on it. Good AI governance covers the model inventory, disparate-impact testing, explainability standards, vendor AI risk reviews, and audit-ready documentation aligned to **NAIC, Colorado SB21-169, NY DFS Circular Letter 7, and the EU AI Act**.
+Good AI governance covers the model inventory, disparate-impact testing, explainability standards, vendor AI risk reviews, and audit-ready documentation aligned to **NAIC, Colorado SB21-169, NY DFS Circular Letter 7, and the EU AI Act**.
 
 What I tell risk and compliance leaders: you can deploy AI faster when compliance is a paved road instead of a gate.
 

@@ -1,0 +1,16 @@
+{%- comment %} Only the fields Google documents for a profile page. {% endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "image": {{ '/images/pramod-misra.jpg' | absolute_url | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "sameAs": {{ site.profiles | jsonify }}
+  }
+}
+</script>

@@ -19,7 +19,7 @@ Three files for an insurance agency, MGA or small carrier that wants to act on t
 <li><p><b>Risk assessment wording</b><br>Word, a sample entry with four decisions to choose from</p><a class="button" href="https://github.com/pramodmisra/insurance-quantum-readiness-kit/releases/latest/download/risk-assessment-wording.docx">Download wording</a></li>
 </ul>
 
-Version 1.0, December 28, 2026. The example is also available as [a CSV file](https://github.com/pramodmisra/insurance-quantum-readiness-kit/releases/latest/download/crypto-inventory.csv). This is research, not legal advice. GitHub hosts the files and counts downloads. I can't see who downloads them.
+Version 1.1, December 28, 2026. The example is also available as [a CSV file](https://github.com/pramodmisra/insurance-quantum-readiness-kit/releases/latest/download/crypto-inventory.csv). This is research, not legal advice. GitHub hosts the files and counts downloads. I can't see who downloads them.
 
 ## How to use it
 
@@ -115,9 +115,9 @@ Choose one statement for each line rated High or Medium:
 
 - **Required in New York:** a risk assessment, reviewed and updated at least once a year (section 500.9).
 - **Recommended, not required:** considering quantum advances in it. The December 3 letter sets no deadline.
-- **Small firms:** by my reading, the limited exemption in section 500.19(a) doesn't remove the risk assessment, the vendor policy or the asset inventory.
+- **Small firms:** the limited exemption in section 500.19(a) doesn't remove these duties. The regulator lists the risk assessment, the vendor policy and the asset inventory among the sections exempt firms must still follow.
 
-The text of [500.9](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.9) and [500.19](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.19) is worth reading yourself.
+Small firms can see [all nine duties that still apply](/nydfs-small-firm-exemption). The text of [500.9](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.9) and [500.19](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-500.19) is worth reading yourself.
 
 ## Use it freely
 

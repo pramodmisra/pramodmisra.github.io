@@ -11,7 +11,7 @@ section: ai
 
 ## Why this is hard
 
-Every carrier and large agency has the same problem: **book-of-business truth is scattered** across Applied Epic / Vertafore / Guidewire / mainframes / Excel, with inconsistent entity resolution between policy, client, location, and exposure. A modern lakehouse (BigQuery / Snowflake / Databricks) with **deterministic entity resolution** and a **semantic layer** is the precondition for everything else — analytics, AI, regulatory reporting, and M&A integration.
+Carriers and large agencies tend to share one problem: **book-of-business truth is scattered** across Applied Epic / Vertafore / Guidewire / mainframes / Excel, with inconsistent entity resolution between policy, client, location, and exposure. A modern lakehouse (BigQuery / Snowflake / Databricks) with **deterministic entity resolution** and a **semantic layer** is the precondition for everything else — analytics, AI, regulatory reporting, and M&A integration.
 
 ## What I've shipped
 
