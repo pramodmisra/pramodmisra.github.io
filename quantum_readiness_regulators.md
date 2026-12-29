@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Which regulators have set post-quantum deadlines for insurers?
-description: No US regulator has, as of December 2026. Germany expects a roadmap by June 2027. What each regulator said, and whether it's a rule or advice.
+description: No US regulator has, as of December 2026. India requires an inventory and Germany expects a roadmap by June 2027. What each one said, and its force.
 permalink: /quantum-readiness-regulators
 section: quantum
 date: 2026-12-28
@@ -13,7 +13,9 @@ seo:
 
 *Last verified December 24 to 28, 2026. This is research, not legal advice.*
 
-**In the United States, none that I've found as of December 28, 2026.** What exists is advice, plus older duties the advice now points to. Germany has gone furthest: BaFin expects firms under the EU's DORA rules, including insurers except the smallest, to have a roadmap by June 30, 2027 and critical systems moved by the end of 2030 ([notice, in German](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)). Canada's regulator told insurers to "immediately accelerate" ([OSFI](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration)).
+**In the United States, none that I've found as of December 28, 2026.** What exists is advice, plus older duties the advice now points to.
+
+Two countries stand out abroad. **India** has the only binding requirement I've found. Its insurance regulator's audit rules check whether insurers and brokers keep an up-to-date inventory of their cryptography, with no date for replacing it ([IRDAI](https://irdai.gov.in/en/document-detail?documentId=9189223)). **Germany** has the most detailed final timetable. BaFin expects firms under the EU's DORA rules, including insurers except the smallest, to have a roadmap by June 30, 2027 and critical systems moved by the end of 2030 ([notice, in German](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)).
 
 ## If you're a small New York firm
 
@@ -48,11 +50,15 @@ The NAIC's cybersecurity working group planned meetings on quantum risk in Augus
 
 | Who | What it says | Force |
 |---|---|---|
+| India, IRDAI, April 6, 2026 | Audit control 110 asks whether the firm keeps an up-to-date inventory of its cryptographic assets, to prepare for post-quantum cryptography ([guidelines, Annexure B](https://irdai.gov.in/en/document-detail?documentId=9189223)) | **Binding** on insurers, brokers, corporate agents and others from the financial year that began in April 2026. No migration date |
 | Canada, OSFI, December 11, 2026 | Institutions, including insurers, should "immediately accelerate" ([letter](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration)) | Supervisory expectation |
 | Germany, BaFin, December 7, 2026 | A roadmap approved by management by June 30, 2027, a full inventory by the end of 2028, critical systems and long-lived data by the end of 2030, and the rest by the end of 2035 ([notice, in German](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html)) | Supervisory expectation for firms under the EU's DORA rules, which cover insurers except the smallest. Dates may move earlier |
+| Australia, APRA, November 12, 2026 | Encourages the banks, insurers and superannuation funds it regulates "to begin identifying where vulnerable cryptography is used" ([outlook](https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026)). Its corporate plan points to national dates: a plan by the end of 2026, and a start by the end of 2028 ([plan](https://www.apra.gov.au/apra-corporate-plan-2026-27/our-strategic-objectives)) | Encouragement, plus an expectation of "timely progress" |
+| South Korea, FSC, December 28, 2026 | Large financial institutions "will be required" to submit transition plans and report progress ([release](https://www.fsc.go.kr/eng/pr010101/88477)) | Announced, not yet a rule. The 2027 date in the news applies to virtual-asset firms, not insurers |
 | European Supervisory Authorities, September 23, 2026 | Plan and prepare for quantum risk ([update](https://www.esma.europa.eu/sites/default/files/2026-09/JC_2026_29_JC_update_on_risks_and_vulnerabilities_autumn_2026.pdf)) | Recommendation. No date for firms |
 | Switzerland, FINMA, July 9, 2026 | Have a roadmap by mid-2027 ([guidance](https://finma.ch/en/news/2026/07/20260709-mm-am-05-26)) | Recommendation |
 | Singapore, MAS, November 2026 | Plan by the end of 2027, critical systems by the end of 2030, the rest by the end of 2034 ([paper](https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/p019-2026-november-2026-consultation-paper-on-quantumsafe-migration-guidance-and-timelines-for-the-f.pdf)) | Proposal, not binding |
+| UK, FCA, November 4, 2026 | "We expect firms to act now" to understand the cryptography they use. Points to national dates of 2028, 2031 and 2035 ([blog](https://www.fca.org.uk/news/blogs/act-now-be-resilient-quantum-future)) | An expectation, stated in a blog. Insurers aren't named |
 | UK, Bank of England, PRA and FCA, November 19, 2026 | Describes effective practices, and doesn't name insurers ([practices](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing)) | Not a formal expectation |
 | G7 Cyber Expert Group, January 2026 | Aims at 2035 overall ([roadmap](https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf)) | Says it sets no regulatory expectations |
 
@@ -62,6 +68,7 @@ A report by KPMG, Lloyd's of London and QuantumBasel calls long-term confidentia
 
 ## What changed
 
+- **December 28, 2026, correction:** this page said Germany had gone furthest. That overlooked India's binding inventory requirement. Added India, Australia, South Korea and the UK's FCA, each read at the source.
 - **December 28, 2026:** page published, then updated the same day. Added the Governor's December 14 release and the regulator's own list for exempt firms, which confirms what this page had given as my reading.
 
 Seen something I've missed? [Message me on LinkedIn](https://www.linkedin.com/in/pramodmisra/).
